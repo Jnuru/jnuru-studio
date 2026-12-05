@@ -48,4 +48,8 @@
     <loc>https://jnuru.studio/blog/you-cant-teach-taste/</loc>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://jnuru.studio/music/</loc>
+    <priority>0.6</priority>
+  </url>
 </urlset>
