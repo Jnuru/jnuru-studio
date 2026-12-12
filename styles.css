@@ -3492,3 +3492,73 @@ body.glitching::after{
 }
 .inquiry-fields .onboard-file:focus{ border-color: var(--forest); }
 .onboard__form .inquiry-progress{ scroll-margin-top: 160px; }
+
+/* --- Onboarding review pass: clearer labels, visible fields, desktop sidebar --- */
+.onboard .inquiry-fields label,
+.onboard .onboard-label{
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--fg);
+}
+.onboard .inquiry-fields label i,
+.onboard .onboard-label i{ font-style: normal; font-weight: 400; color: var(--muted); opacity: 1; }
+.onboard .onboard-uploads label{ font-weight: 400; color: var(--muted); }
+
+.onboard-req{
+  margin-left: 6px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--forest-soft);
+  color: var(--forest-ink);
+  font-family: var(--mono);
+  font-size: 0.66rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  vertical-align: 2px;
+}
+.dark .onboard-req{ color: var(--forest-ink); background: rgba(111,138,122,0.18); }
+
+.onboard .inquiry-fields input:not([type="radio"]):not([type="file"]),
+.onboard .inquiry-fields textarea{
+  padding: 12px 14px;
+  border: 1px solid var(--divider);
+  border-radius: 10px;
+  background: rgba(255,255,255,0.55);
+}
+.dark .onboard .inquiry-fields input:not([type="radio"]):not([type="file"]),
+.dark .onboard .inquiry-fields textarea{ background: rgba(255,255,255,0.04); }
+.onboard .inquiry-fields input:not([type="radio"]):not([type="file"]):focus,
+.onboard .inquiry-fields textarea:focus{
+  border-color: var(--forest);
+  box-shadow: 0 0 0 3px var(--forest-soft);
+}
+.onboard .inquiry-fields ::placeholder{ color: var(--muted); opacity: .6; }
+
+.onboard-required-note{ margin: 0 0 var(--s3); }
+.onboard-saved{ text-transform: none; letter-spacing: 0; }
+
+/* keep the theme toggle on the logo row on phones */
+@media (max-width: 760px){
+  .topbar--min{ flex-direction: row; align-items: center; }
+}
+
+/* desktop: form left, sticky "what happens next" right */
+.onboard__layout{ display: flex; flex-direction: column; gap: var(--s5); margin-top: var(--s5); }
+.onboard__layout .onboard__form{ margin-top: 0; }
+@media (min-width: 1000px){
+  .onboard__layout{ flex-direction: row; align-items: flex-start; gap: var(--s5); }
+  .onboard__layout .onboard__form{ flex: 1 1 auto; }
+  .onboard-aside{ flex: 0 0 300px; position: sticky; top: 120px; }
+}
+.onboard-card{
+  padding: var(--s3);
+  border: 1px solid var(--divider);
+  border-radius: var(--radius);
+  background: var(--glass-fill);
+}
+.onboard-timeline{ margin: 0; padding: 0; }
+.onboard-card__help{ margin: var(--s3) 0 0; color: var(--muted); font-size: var(--small); line-height: 1.55; }
+.onboard-card__help a{ color: var(--forest); }

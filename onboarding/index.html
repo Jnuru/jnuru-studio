@@ -14,7 +14,7 @@
 <body>
   <header class="site-header">
     <div class="wrap">
-      <div class="topbar">
+      <div class="topbar topbar--min">
         <div class="brand">
           <a class="brand__name" href="/">jnuru.studio</a>
           <p class="brand__meta">systems • form • reason</p>
@@ -41,6 +41,7 @@
           </p>
         </div>
 
+        <div class="onboard__layout">
         <div class="inquiry onboard__form">
           <div class="inquiry-progress" role="progressbar" aria-label="Onboarding progress"
                aria-valuemin="0" aria-valuemax="100" aria-valuenow="20" data-ob-progress>
@@ -48,7 +49,11 @@
           </div>
           <div class="inquiry-meta">
             <span data-ob-count aria-live="polite">Step 1 of 5 · The basics</span>
+            <span class="onboard-saved" data-ob-saved aria-live="polite"></span>
           </div>
+          <p class="onboard-note onboard-required-note">
+            Only <b>business name, your name and email</b> are required. Everything else is optional.
+          </p>
 
           <form name="client-onboarding" method="POST" action="/onboarding/thanks/"
                 enctype="multipart/form-data"
@@ -65,11 +70,11 @@
 
               <div class="inquiry-fields">
                 <div>
-                  <label for="ob-business">Business name</label>
+                  <label for="ob-business">Business name <span class="onboard-req">Required</span></label>
                   <input id="ob-business" name="business_name" autocomplete="organization" required />
                 </div>
                 <div>
-                  <label for="ob-name">Your name</label>
+                  <label for="ob-name">Your name <span class="onboard-req">Required</span></label>
                   <input id="ob-name" name="contact_name" autocomplete="name" required />
                 </div>
                 <div class="onboard-row">
@@ -78,7 +83,7 @@
                     <input id="ob-phone" name="phone" type="tel" autocomplete="tel" />
                   </div>
                   <div>
-                    <label for="ob-email">Email</label>
+                    <label for="ob-email">Email <span class="onboard-req">Required</span></label>
                     <input id="ob-email" name="email" type="email" autocomplete="email" required />
                   </div>
                 </div>
@@ -93,7 +98,7 @@
                 </div>
                 <div>
                   <label for="ob-colors">Brand colors, if you know them <i>(hex codes or plain words)</i></label>
-                  <input id="ob-colors" name="brand_colors" placeholder="#3F4F45, cream, warm gold" />
+                  <input id="ob-colors" name="brand_colors" placeholder="e.g. #3F4F45, cream, warm gold" />
                 </div>
               </div>
             </fieldset>
@@ -123,7 +128,7 @@
                   </div>
                 </div>
                 <div>
-                  <label for="ob-action-other">If other, what is it? <i>(optional)</i></label>
+                  <label for="ob-action-other">If other, what is it?</label>
                   <input id="ob-action-other" name="primary_action_other" />
                 </div>
 
@@ -134,7 +139,7 @@
                 <div>
                   <label for="ob-services">Main services or products, with prices <i>(one per line)</i></label>
                   <textarea id="ob-services" name="services_and_prices" rows="5"
-                            placeholder="Full install · from $1,200&#10;Annual service · $150"></textarea>
+                            placeholder="e.g. Full install · from $1,200&#10;Annual service · $150"></textarea>
                 </div>
               </div>
             </fieldset>
@@ -146,12 +151,12 @@
               <div class="inquiry-fields">
                 <div>
                   <label for="ob-words">Three words for how you want people to feel</label>
-                  <input id="ob-words" name="three_words" placeholder="Calm, trusted, local" />
+                  <input id="ob-words" name="three_words" placeholder="e.g. calm, trusted, local" />
                 </div>
                 <div>
                   <label for="ob-sites">2–3 websites you like, and why <i>(any industry)</i></label>
                   <textarea id="ob-sites" name="websites_you_like" rows="5"
-                            placeholder="example.com · love how simple the menu is"></textarea>
+                            placeholder="e.g. example.com · love how simple the menu is"></textarea>
                 </div>
               </div>
             </fieldset>
@@ -250,7 +255,7 @@
                 </div>
 
                 <div>
-                  <label for="ob-notes">Anything else I should know? <i>(optional)</i></label>
+                  <label for="ob-notes">Anything else I should know?</label>
                   <textarea id="ob-notes" name="notes" rows="3"></textarea>
                 </div>
               </div>
@@ -263,6 +268,22 @@
             </div>
             <p class="inquiry-err" data-ob-error aria-live="assertive"></p>
           </form>
+        </div>
+
+        <aside class="onboard-aside" aria-labelledby="ob-next-title">
+          <div class="onboard-card">
+            <p class="inquiry-eyebrow" id="ob-next-title">What happens next</p>
+            <ol class="inquiry-timeline onboard-timeline">
+              <li><span class="inquiry-num">1</span><div><b>I read everything</b><small>Before we meet, so we don't spend the session on basics.</small></div></li>
+              <li><span class="inquiry-num">2</span><div><b>Blueprint session</b><small>We map your pages, what each one needs to do, and any content gaps.</small></div></li>
+              <li><span class="inquiry-num">3</span><div><b>Design, build, launch</b><small>Most sites launch in [X–Y weeks] once content is in. Missing pieces are what slow it down.</small></div></li>
+            </ol>
+            <p class="onboard-card__help">
+              Stuck on a question? Skip it, or text me at [YOUR NUMBER]. You can also email
+              <a href="mailto:hello@jnuru.studio">hello@jnuru.studio</a>.
+            </p>
+          </div>
+        </aside>
         </div>
       </div>
     </section>

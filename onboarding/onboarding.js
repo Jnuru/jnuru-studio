@@ -17,8 +17,56 @@
   var sizeEl = form.querySelector("[data-ob-size]");
   var fileInputs = Array.prototype.slice.call(form.querySelectorAll("[data-ob-file]"));
 
+  var savedEl = document.querySelector("[data-ob-saved]");
+
   var MAX_BYTES = 8 * 1024 * 1024; // Netlify's limit for one submission
+  var STORE_KEY = "jnuru_onboarding_v1"; // answers saved on this device only
   var current = 0;
+  var saveTimer = null;
+
+  /* ---------- autosave (text and choices only; files can't be saved) ---------- */
+  function savable(el) {
+    return el.name && el.type !== "file" && el.type !== "hidden" &&
+      el.type !== "submit" && el.type !== "button" && el.name !== "bot-field";
+  }
+
+  function saveNow() {
+    var data = { step: current, fields: {} };
+    Array.prototype.forEach.call(form.elements, function (el) {
+      if (!savable(el)) return;
+      if (el.type === "radio") {
+        if (el.checked) data.fields[el.name] = el.value;
+      } else if (el.value) {
+        data.fields[el.name] = el.value;
+      }
+    });
+    try {
+      localStorage.setItem(STORE_KEY, JSON.stringify(data));
+      if (savedEl) savedEl.textContent = "Saved on this device";
+    } catch (e) { /* private mode or storage full: carry on without saving */ }
+  }
+
+  function queueSave() {
+    clearTimeout(saveTimer);
+    saveTimer = setTimeout(saveNow, 400);
+  }
+
+  function restore() {
+    var data;
+    try { data = JSON.parse(localStorage.getItem(STORE_KEY) || "null"); } catch (e) { data = null; }
+    if (!data || !data.fields) return 0;
+    var any = false;
+    Array.prototype.forEach.call(form.elements, function (el) {
+      if (!savable(el) || !(el.name in data.fields)) return;
+      any = true;
+      if (el.type === "radio") el.checked = el.value === data.fields[el.name];
+      else el.value = data.fields[el.name];
+    });
+    if (any && savedEl) savedEl.textContent = "Welcome back. Re-add any photos.";
+    var step = parseInt(data.step, 10);
+    return any && step >= 0 && step < steps.length ? step : 0;
+  }
+
 
   form.classList.add("ob-ready");
 
@@ -73,6 +121,7 @@
     count.textContent =
       "Step " + (index + 1) + " of " + steps.length + " · " + steps[index].getAttribute("data-title");
     errorEl.textContent = "";
+    if (moveFocus) queueSave();
 
     if (moveFocus) {
       var legend = steps[index].querySelector("legend");
@@ -100,6 +149,9 @@
     e.preventDefault();
     nextBtn.click();
   });
+
+  form.addEventListener("input", queueSave);
+  form.addEventListener("change", queueSave);
 
   fileInputs.forEach(function (input) {
     input.addEventListener("change", checkSize);
@@ -133,5 +185,5 @@
     submitBtn.textContent = "Send it over →";
   });
 
-  show(0, false);
+  show(restore(), false);
 })();
