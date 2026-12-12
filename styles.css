@@ -3356,3 +3356,139 @@ body.glitching::after{
   color: var(--muted);
   font-size: var(--body);
 }
+
+/* --------- Client onboarding (/onboarding) ---------
+   Builds on the .inquiry form styles above. Without JS every step
+   shows as one long form; onboarding.js adds .ob-ready to step it. */
+.onboard__form{ margin-top: var(--s5); max-width: 680px; }
+
+.onboard-step{
+  border: 0;
+  margin: 0 0 var(--s5);
+  padding: 0;
+  min-width: 0;
+}
+.ob-ready .onboard-step{ display: none; margin-bottom: 0; }
+.ob-ready .onboard-step.active{ display: block; animation: inquiry-in .4s cubic-bezier(.2,0,.2,1); }
+@media (prefers-reduced-motion: reduce){
+  .ob-ready .onboard-step.active{ animation: none; }
+}
+
+.onboard-step legend{ padding: 0; display: block; }
+.onboard-step legend:focus{ outline: none; }
+.onboard-legend{
+  display: block;
+  font-family: var(--serif);
+  font-size: clamp(24px, 4.4vw, 30px);
+  line-height: 1.25;
+}
+
+.onboard-label{
+  margin: 0 0 10px;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.onboard-label i{ font-style: normal; opacity: .7; text-transform: none; letter-spacing: 0; }
+
+/* two fields side by side on wider screens */
+.onboard-row{ display: grid; grid-template-columns: 1fr; gap: 20px; }
+@media (min-width: 640px){
+  .onboard-row{ grid-template-columns: 1fr 1fr; }
+}
+
+/* radio chips: real radio inputs, styled */
+.onboard-chips{ display: flex; flex-wrap: wrap; gap: 8px; }
+.onboard-chip{ position: relative; cursor: pointer; }
+.onboard-chip input{
+  position: absolute; opacity: 0; width: 1px; height: 1px; margin: 0;
+}
+.onboard-chip span{
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 10px 16px;
+  border: 1px solid var(--divider);
+  border-radius: 999px;
+  background: var(--glass-fill);
+  color: var(--fg);
+  font-size: var(--small);
+  transition: border-color .18s, background .18s;
+}
+.onboard-chip:hover span{ border-color: var(--forest); }
+.onboard-chip input:checked + span{
+  border-color: var(--forest);
+  background: var(--forest-soft);
+  font-weight: 500;
+}
+.onboard-chip input:focus-visible + span{ outline: 2px solid var(--forest); outline-offset: 2px; }
+
+/* file uploads */
+.onboard-uploads{ display: grid; grid-template-columns: 1fr; gap: 16px; }
+@media (min-width: 640px){
+  .onboard-uploads{ grid-template-columns: 1fr 1fr; }
+}
+.onboard-file{
+  display: block;
+  width: 100%;
+  padding: 12px;
+  border: 1px dashed var(--divider);
+  border-radius: var(--radius);
+  background: var(--glass-fill);
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: var(--small);
+}
+.onboard-file:focus-visible{ outline: 2px solid var(--forest); outline-offset: 2px; }
+.onboard-file::file-selector-button{
+  margin-right: 12px;
+  padding: 8px 14px;
+  border: 1px solid var(--divider);
+  border-radius: 999px;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.onboard-note{ margin: 12px 0 0; color: var(--muted); font-size: var(--small); line-height: 1.55; }
+.onboard-note b{ color: var(--fg); font-weight: 600; }
+.onboard-note--warn{ color: var(--fg); }
+.onboard-note--warn:empty{ display: none; }
+
+.onboard-actions{
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s3);
+  margin-top: var(--s4);
+}
+.onboard-actions .inquiry-cta{ margin-top: 0; margin-left: auto; }
+.onboard-actions [hidden]{ display: none; }
+.onboard-back{ background: none; border: 0; border-bottom: 1px solid var(--divider); cursor: pointer; }
+
+/* thanks page */
+.onboard-thanks .contact{ margin-top: var(--s4); }
+/* darker error text so it passes 4.5:1 on both themes */
+.onboard .inquiry-err{ color: #9E3F2A; }
+.dark .onboard .inquiry-err{ color: #E8957F; }
+/* undo the mono field-label style for chips and keep the upload box */
+.inquiry-fields .onboard-chip{
+  display: inline-block; margin: 0;
+  font-family: var(--sans); font-size: inherit;
+  letter-spacing: 0; text-transform: none; color: var(--fg);
+}
+.inquiry-fields .onboard-file{
+  padding: 12px;
+  border: 1px dashed var(--divider);
+  border-radius: var(--radius);
+  background: var(--glass-fill);
+}
+.inquiry-fields .onboard-file:focus{ border-color: var(--forest); }
+.onboard__form .inquiry-progress{ scroll-margin-top: 160px; }

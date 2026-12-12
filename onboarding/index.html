@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Client onboarding | jnuru.studio</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <script>
+    try { document.documentElement.classList.add("no-loader"); } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <div class="topbar">
+        <div class="brand">
+          <a class="brand__name" href="/">jnuru.studio</a>
+          <p class="brand__meta">systems • form • reason</p>
+        </div>
+
+        <nav class="nav">
+          <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle theme">
+            <span aria-hidden="true">◐</span>
+          </button>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section onboard">
+      <div class="wrap">
+        <p class="kicker">CLIENT ONBOARDING</p>
+        <h1 class="display italic">Welcome aboard.</h1>
+        <div class="prose">
+          <p>
+            This takes about 15 minutes. The more you give me here, the faster your site launches.
+            Skip anything you don't know yet, and we'll cover it in your Blueprint session.
+          </p>
+        </div>
+
+        <div class="inquiry onboard__form">
+          <div class="inquiry-progress" role="progressbar" aria-label="Onboarding progress"
+               aria-valuemin="0" aria-valuemax="100" aria-valuenow="20" data-ob-progress>
+            <span data-ob-bar></span>
+          </div>
+          <div class="inquiry-meta">
+            <span data-ob-count aria-live="polite">Step 1 of 5 · The basics</span>
+          </div>
+
+          <form name="client-onboarding" method="POST" action="/onboarding/thanks/"
+                enctype="multipart/form-data"
+                data-netlify="true" data-netlify-honeypot="bot-field" data-ob-form>
+
+            <input type="hidden" name="form-name" value="client-onboarding" />
+            <p class="inquiry-hp">
+              <label>Don't fill this out <input name="bot-field" tabindex="-1" autocomplete="off" /></label>
+            </p>
+
+            <!-- ============ 1 · THE BASICS ============ -->
+            <fieldset class="onboard-step" data-ob-step data-title="The basics">
+              <legend><span class="inquiry-eyebrow">01</span><span class="onboard-legend">The basics</span></legend>
+
+              <div class="inquiry-fields">
+                <div>
+                  <label for="ob-business">Business name</label>
+                  <input id="ob-business" name="business_name" autocomplete="organization" required />
+                </div>
+                <div>
+                  <label for="ob-name">Your name</label>
+                  <input id="ob-name" name="contact_name" autocomplete="name" required />
+                </div>
+                <div class="onboard-row">
+                  <div>
+                    <label for="ob-phone">Phone</label>
+                    <input id="ob-phone" name="phone" type="tel" autocomplete="tel" />
+                  </div>
+                  <div>
+                    <label for="ob-email">Email</label>
+                    <input id="ob-email" name="email" type="email" autocomplete="email" required />
+                  </div>
+                </div>
+                <div>
+                  <label for="ob-links">Current website or social links <i>(one per line)</i></label>
+                  <textarea id="ob-links" name="current_links" rows="3"></textarea>
+                </div>
+                <div>
+                  <label for="ob-logo">Logo or brand files <i>(PNG, SVG, PDF or AI)</i></label>
+                  <input id="ob-logo" name="logo_file" type="file" class="onboard-file"
+                         accept="image/*,.pdf,.ai,.eps,.svg" data-ob-file />
+                </div>
+                <div>
+                  <label for="ob-colors">Brand colors, if you know them <i>(hex codes or plain words)</i></label>
+                  <input id="ob-colors" name="brand_colors" placeholder="#3F4F45, cream, warm gold" />
+                </div>
+              </div>
+            </fieldset>
+
+            <!-- ============ 2 · WHAT YOU DO ============ -->
+            <fieldset class="onboard-step" data-ob-step data-title="What you do">
+              <legend><span class="inquiry-eyebrow">02</span><span class="onboard-legend">What you do</span></legend>
+
+              <div class="inquiry-fields">
+                <div>
+                  <label for="ob-what">What you do, in 1–2 sentences</label>
+                  <textarea id="ob-what" name="what_you_do" rows="3"></textarea>
+                </div>
+                <div>
+                  <label for="ob-customer">Who's your ideal customer?</label>
+                  <textarea id="ob-customer" name="ideal_customer" rows="3"></textarea>
+                </div>
+
+                <div role="radiogroup" aria-labelledby="ob-action-label">
+                  <p class="onboard-label" id="ob-action-label">The #1 thing you want visitors to do</p>
+                  <div class="onboard-chips">
+                    <label class="onboard-chip"><input type="radio" name="primary_action" value="Call" /><span>Call</span></label>
+                    <label class="onboard-chip"><input type="radio" name="primary_action" value="Book" /><span>Book</span></label>
+                    <label class="onboard-chip"><input type="radio" name="primary_action" value="Buy" /><span>Buy</span></label>
+                    <label class="onboard-chip"><input type="radio" name="primary_action" value="Visit" /><span>Visit</span></label>
+                    <label class="onboard-chip"><input type="radio" name="primary_action" value="Other" /><span>Other</span></label>
+                  </div>
+                </div>
+                <div>
+                  <label for="ob-action-other">If other, what is it? <i>(optional)</i></label>
+                  <input id="ob-action-other" name="primary_action_other" />
+                </div>
+
+                <div>
+                  <label for="ob-different">What makes you different?</label>
+                  <textarea id="ob-different" name="what_makes_you_different" rows="3"></textarea>
+                </div>
+                <div>
+                  <label for="ob-services">Main services or products, with prices <i>(one per line)</i></label>
+                  <textarea id="ob-services" name="services_and_prices" rows="5"
+                            placeholder="Full install · from $1,200&#10;Annual service · $150"></textarea>
+                </div>
+              </div>
+            </fieldset>
+
+            <!-- ============ 3 · YOUR VOICE ============ -->
+            <fieldset class="onboard-step" data-ob-step data-title="Your voice">
+              <legend><span class="inquiry-eyebrow">03</span><span class="onboard-legend">Your voice</span></legend>
+
+              <div class="inquiry-fields">
+                <div>
+                  <label for="ob-words">Three words for how you want people to feel</label>
+                  <input id="ob-words" name="three_words" placeholder="Calm, trusted, local" />
+                </div>
+                <div>
+                  <label for="ob-sites">2–3 websites you like, and why <i>(any industry)</i></label>
+                  <textarea id="ob-sites" name="websites_you_like" rows="5"
+                            placeholder="example.com · love how simple the menu is"></textarea>
+                </div>
+              </div>
+            </fieldset>
+
+            <!-- ============ 4 · CONTENT ============ -->
+            <fieldset class="onboard-step" data-ob-step data-title="Content">
+              <legend><span class="inquiry-eyebrow">04</span><span class="onboard-legend">Content</span></legend>
+              <p class="inquiry-helper">Words and photos are what slow most sites down. Send what you have, even if it's rough.</p>
+
+              <div class="inquiry-fields">
+                <div role="radiogroup" aria-labelledby="ob-copy-label">
+                  <p class="onboard-label" id="ob-copy-label">Do you have copy (the words) for your site?</p>
+                  <div class="onboard-chips">
+                    <label class="onboard-chip"><input type="radio" name="has_copy" value="Yes" /><span>Yes</span></label>
+                    <label class="onboard-chip"><input type="radio" name="has_copy" value="Some" /><span>Some</span></label>
+                    <label class="onboard-chip"><input type="radio" name="has_copy" value="No, write it for me" /><span>No, write it for me</span></label>
+                  </div>
+                </div>
+
+                <div>
+                  <p class="onboard-label">Photos <i>(one per slot)</i></p>
+                  <div class="onboard-uploads">
+                    <div>
+                      <label for="ob-photo-you">You</label>
+                      <input id="ob-photo-you" name="photo_you" type="file" class="onboard-file" accept="image/*" data-ob-file />
+                    </div>
+                    <div>
+                      <label for="ob-photo-space">Your space</label>
+                      <input id="ob-photo-space" name="photo_space" type="file" class="onboard-file" accept="image/*" data-ob-file />
+                    </div>
+                    <div>
+                      <label for="ob-photo-work">Your work</label>
+                      <input id="ob-photo-work" name="photo_work" type="file" class="onboard-file" accept="image/*" data-ob-file />
+                    </div>
+                    <div>
+                      <label for="ob-photo-team">Your team</label>
+                      <input id="ob-photo-team" name="photo_team" type="file" class="onboard-file" accept="image/*" data-ob-file />
+                    </div>
+                  </div>
+                  <p class="onboard-note">
+                    Uploads are capped at <b>8 MB total</b> per submission. Got a big batch?
+                    Drop it in Google Drive or Dropbox and paste the link below.
+                  </p>
+                  <p class="onboard-note onboard-note--warn" data-ob-size aria-live="polite"></p>
+                </div>
+
+                <div role="radiogroup" aria-labelledby="ob-nophotos-label">
+                  <p class="onboard-label" id="ob-nophotos-label">No photos yet? What works for you?</p>
+                  <div class="onboard-chips">
+                    <label class="onboard-chip"><input type="radio" name="no_photos_plan" value="I'll shoot on my phone" /><span>I'll shoot on my phone</span></label>
+                    <label class="onboard-chip"><input type="radio" name="no_photos_plan" value="Use stock for now" /><span>Use stock for now</span></label>
+                    <label class="onboard-chip"><input type="radio" name="no_photos_plan" value="I want a photo shoot" /><span>I want a photo shoot</span></label>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="ob-files-link">Google Drive or Dropbox link for extra files</label>
+                  <input id="ob-files-link" name="files_link" type="url" inputmode="url" placeholder="https://" />
+                </div>
+                <div>
+                  <label for="ob-testimonials">Testimonials or reviews to feature <i>(paste them or link them)</i></label>
+                  <textarea id="ob-testimonials" name="testimonials" rows="4"></textarea>
+                </div>
+              </div>
+            </fieldset>
+
+            <!-- ============ 5 · LOGISTICS ============ -->
+            <fieldset class="onboard-step" data-ob-step data-title="Logistics">
+              <legend><span class="inquiry-eyebrow">05</span><span class="onboard-legend">Logistics</span></legend>
+
+              <div class="inquiry-fields">
+                <div role="radiogroup" aria-labelledby="ob-domain-label">
+                  <p class="onboard-label" id="ob-domain-label">Do you own a domain?</p>
+                  <div class="onboard-chips">
+                    <label class="onboard-chip"><input type="radio" name="owns_domain" value="Yes" /><span>Yes</span></label>
+                    <label class="onboard-chip"><input type="radio" name="owns_domain" value="No" /><span>No</span></label>
+                    <label class="onboard-chip"><input type="radio" name="owns_domain" value="Not sure" /><span>Not sure</span></label>
+                  </div>
+                </div>
+                <div>
+                  <label for="ob-registrar">Where is it registered? <i>(GoDaddy, Squarespace, Google…)</i></label>
+                  <input id="ob-registrar" name="domain_registrar" />
+                </div>
+                <div>
+                  <label for="ob-deadline">Launch date or deadline <i>(and why, if there's an event)</i></label>
+                  <input id="ob-deadline" name="launch_deadline" />
+                </div>
+
+                <div role="radiogroup" aria-labelledby="ob-tambran-label">
+                  <p class="onboard-label" id="ob-tambran-label">Interested in Tambran (hosting &amp; care) after launch?</p>
+                  <div class="onboard-chips">
+                    <label class="onboard-chip"><input type="radio" name="tambran_interest" value="Yes" /><span>Yes</span></label>
+                    <label class="onboard-chip"><input type="radio" name="tambran_interest" value="Maybe" /><span>Maybe</span></label>
+                    <label class="onboard-chip"><input type="radio" name="tambran_interest" value="No" /><span>No</span></label>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="ob-notes">Anything else I should know? <i>(optional)</i></label>
+                  <textarea id="ob-notes" name="notes" rows="3"></textarea>
+                </div>
+              </div>
+            </fieldset>
+
+            <div class="onboard-actions">
+              <button type="button" class="inquiry-cta-secondary onboard-back" data-ob-back hidden>← Back</button>
+              <button type="button" class="inquiry-cta" data-ob-next hidden>Continue →</button>
+              <button type="submit" class="inquiry-cta" data-ob-submit>Send it over →</button>
+            </div>
+            <p class="inquiry-err" data-ob-error aria-live="assertive"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="wrap footer__inner">
+        <p class="muted">© <span id="year"></span> jnuru.studio</p>
+        <p class="muted">Independent web systems studio • Overland, St. Louis</p>
+      </div>
+    </footer>
+  </main>
+
+  <script src="/script.js" defer></script>
+  <script src="/onboarding/onboarding.js" defer></script>
+</body>
+</html>
