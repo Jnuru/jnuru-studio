@@ -10,7 +10,7 @@
 (() => {
   "use strict";
 
-  const DRIVE_URL = ""; // paste the Apps Script web app URL here
+  const DRIVE_URL = "https://script.google.com/macros/s/AKfycbzhlJu5w58jmslowKBtDPSpvFQnjWPBeldrA-zHIOLIul8ByFQ-FxOMTgn5-3cON9Wq/exec";
   const CAL_URL = "https://cal.com/jnuru-goodwin-qhx2ee";
   const ASSET_DAYS = 7, WORDS_DAYS = 10;
   const MAX_MB = 40;
