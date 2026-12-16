@@ -48,10 +48,17 @@ function doPost(e) {
       });
       doc.saveAndClose();
       DriveApp.getFileById(doc.getId()).moveTo(client);
+      const lines = String(d.text || '').split('\n').map(function (l) {
+        if (/^## /.test(l)) return '<p style="margin:22px 0 6px;font-family:Menlo,Consolas,monospace;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#56603A">' + escH_(l.slice(3)) + '</p>';
+        return l ? '<p style="margin:0 0 4px;font-size:15px">' + escH_(l) + '</p>' : '';
+      }).join('');
       MailApp.sendEmail({
         to: Session.getEffectiveUser().getEmail(),
         subject: 'Onboarding done: ' + clean_(d.client),
-        body: String(d.text || '') + '\n\nFolder: ' + client.getUrl()
+        body: String(d.text || '') + '\n\nFolder: ' + client.getUrl(),
+        htmlBody: shell_('<p style="margin:0 0 6px;font-size:22px">' + escH_(clean_(d.client)) + ' finished onboarding.</p>' +
+          '<p style="margin:0 0 22px;color:#6B6A66">Their files and answers are in Drive.</p>' + button_(client.getUrl(), 'Open their folder') + lines),
+        name: 'Jnuru Studio Onboarding'
       });
       return out_({ ok: true });
     }
@@ -83,20 +90,55 @@ function welcome_(d) {
       'Two dates to know:\nLogo and photos: ' + d.assetsDue + '\nWords and answers: ' + d.wordsDue + '\n\n' +
       'These dates are firm. If something isn\'t in by then, I keep building with stand-ins so your launch stays on track, and you can swap in your own later.\n\n' +
       'Once you\'re done, you\'ll see a button to book our kickoff call.\n\nTalk soon,\nJnuru\nJnuru Studio · jnuru.studio';
-    const html = '<div style="font-family:Georgia,serif;color:#2A2A28;max-width:520px;line-height:1.6;font-size:16px">' +
-      '<p>Hey ' + esc(name) + ',</p>' +
-      '<p>Welcome to the shade. Your deposit came through, and I\'m excited to build this with you.</p>' +
-      '<p>Here\'s your onboarding link. It takes about 15 minutes and saves as you go, so you can come back to it.</p>' +
-      '<p style="margin:28px 0"><a href="' + esc(d.link) + '" style="background:#1E1710;color:#F4EEE3;text-decoration:none;padding:14px 26px;border-radius:999px;font-family:Helvetica,Arial,sans-serif;font-size:15px">Start onboarding &rarr;</a></p>' +
-      '<p style="margin-bottom:4px"><b>Two dates to know</b></p>' +
-      '<p style="margin-top:0">Logo and photos: ' + esc(d.assetsDue) + '<br>Words and answers: ' + esc(d.wordsDue) + '</p>' +
-      '<p>These dates are firm. If something isn\'t in by then, I keep building with stand-ins so your launch stays on track, and you can swap in your own later.</p>' +
-      '<p>Once you\'re done, you\'ll see a button to book our kickoff call.</p>' +
-      '<p>Talk soon,<br>Jnuru<br><span style="color:#6B6A66">Jnuru Studio · <a href="https://jnuru.studio" style="color:#6B6A66">jnuru.studio</a></span></p></div>';
+    const html = shell_(
+      '<p style="margin:0 0 18px">Hey ' + esc(name) + ',</p>' +
+      '<p style="margin:0 0 18px">Welcome to the shade. Your deposit came through, and I\'m excited to build this with you.</p>' +
+      '<p style="margin:0 0 26px">Here\'s your onboarding link. It takes about 15 minutes and saves as you go, so you can come back to it.</p>' +
+      button_(d.link, 'Start onboarding') +
+      '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:30px 0 24px;border-top:1px solid #DDD6C8;border-bottom:1px solid #DDD6C8">' +
+        '<tr><td style="padding:14px 0 4px;font-family:Menlo,Consolas,monospace;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#56603A" colspan="2">Two dates to know</td></tr>' +
+        '<tr><td style="padding:6px 0;color:#6B6A66;font-size:15px">Logo and photos</td><td align="right" style="padding:6px 0;font-size:16px;color:#2A2A28">' + esc(d.assetsDue) + '</td></tr>' +
+        '<tr><td style="padding:6px 0 14px;color:#6B6A66;font-size:15px">Words and answers</td><td align="right" style="padding:6px 0 14px;font-size:16px;color:#2A2A28">' + esc(d.wordsDue) + '</td></tr>' +
+      '</table>' +
+      '<p style="margin:0 0 18px;color:#4A4945;font-size:15px">These dates are firm. If something isn\'t in by then, I keep building with stand-ins so your launch stays on track, and you can swap in your own later.</p>' +
+      '<p style="margin:0 0 28px">Once you\'re done, you\'ll see a button to book our kickoff call.</p>' +
+      signoff_());
     MailApp.sendEmail({ to: d.to, subject: subject, body: text, htmlBody: html, name: 'Jnuru Goodwin' });
     props.setProperty(seen, new Date().toISOString());
     return { ok: true };
   } finally { lock.releaseLock(); }
+}
+
+// ---- email look: cream page, serif text, wordmark on top, Tambran mark by the sign-off ----
+const MARK_URL = 'https://jnuru.studio/assets/email/tambran-mark.png';
+let markUrl_ = MARK_URL;
+function escH_(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+function shell_(inner) {
+  return '<!DOCTYPE html><html><body style="margin:0;padding:0;background:#F4F0E6">' +
+    '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#F4F0E6"><tr><td align="center" style="padding:36px 16px">' +
+    '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:540px;font-family:Georgia,\'Times New Roman\',serif;color:#2A2A28;font-size:16px;line-height:1.6">' +
+    '<tr><td style="padding:0 4px 28px;font-size:19px;letter-spacing:-.2px">jnuru<span style="color:#8A877F">.studio</span></td></tr>' +
+    '<tr><td style="background:#FBF9F4;border:1px solid #E6E0D3;border-radius:16px;padding:34px 30px">' + inner + '</td></tr>' +
+    '<tr><td style="padding:22px 4px 0;font-family:Helvetica,Arial,sans-serif;font-size:12px;color:#8A877F">Jnuru Studio &middot; Overland, St. Louis, MO &middot; <a href="https://jnuru.studio" style="color:#8A877F">jnuru.studio</a></td></tr>' +
+    '</table></td></tr></table></body></html>';
+}
+function button_(href, label) {
+  return '<table role="presentation" cellpadding="0" cellspacing="0" style="margin:0 0 6px"><tr><td style="background:#1E1710;border-radius:999px">' +
+    '<a href="' + escH_(href) + '" style="display:inline-block;padding:14px 28px;font-family:Helvetica,Arial,sans-serif;font-size:15px;font-weight:600;color:#F4EEE3;text-decoration:none">' + escH_(label) + ' &rarr;</a></td></tr></table>';
+}
+function signoff_() {
+  return '<table role="presentation" cellpadding="0" cellspacing="0"><tr>' +
+    '<td style="padding-right:14px;vertical-align:middle"><img src="' + markUrl_ + '" width="40" height="35" alt="" style="display:block;border:0"></td>' +
+    '<td style="vertical-align:middle;font-size:16px;line-height:1.4">Talk soon,<br>Jnuru</td></tr></table>';
+}
+
+// Run this from the editor to see the welcome email in your own inbox. Sends nothing to clients.
+function previewWelcomeEmail() {
+  markUrl_ = 'https://deploy-preview-9--jnuru-studio.netlify.app/assets/email/tambran-mark.png';
+  const key = PropertiesService.getScriptProperties().getProperty('WELCOME_KEY');
+  Logger.log(JSON.stringify(welcome_({ key: key, invoice: 'preview_' + Date.now(), to: Session.getEffectiveUser().getEmail(),
+    first: 'Marcus', business: 'Hill Barbers (TEST)', link: 'https://jnuru.studio/onboarding/?b=Hill+Barbers+(TEST)&n=Marcus&s=website',
+    assetsDue: 'Wednesday, Dec 23', wordsDue: 'Saturday, Dec 26' })));
 }
 
 function doGet() { return out_({ ok: true, ping: true }); }
