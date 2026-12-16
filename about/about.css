@@ -104,3 +104,30 @@ html.page-about .nav:not(.is-scrolled) .nav__bar{background:transparent;border-c
 .ab-photo{overflow:clip}
 .ring{vector-effect:non-scaling-stroke;stroke-width:1.5px}
 @media (max-width:899px){.ring{stroke-width:1.2px}.prints{width:min(84%,420px)}}
+
+/* chapter pictures */
+.ring-ch__pic{margin:10px 0 0;width:min(100%,340px);background:#FBF9F4;padding:10px 10px 0;box-shadow:0 14px 30px rgba(42,42,40,.12);transform:rotate(-1.5deg)}
+.ring-ch:nth-child(even) .ring-ch__pic{transform:rotate(1.5deg)}
+.ring-ch__pic img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.ring-ch__pic figcaption{font-family:var(--mono);font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);padding:10px 2px 12px}
+.js .ring-ch__pic{opacity:0;translate:0 14px;transition:opacity .7s var(--ease),translate .7s var(--ease)}
+.js .ring-ch.is-on .ring-ch__pic{opacity:1;translate:0 0}
+@media (max-width:899px){.js .ring-ch__pic{opacity:1;translate:0 0}}
+
+/* facts row */
+.facts{padding:0 0 clamp(40px,6vw,80px)}
+.facts__list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--fg)}
+@media (min-width:760px){.facts__list{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.facts__list li{display:grid;gap:6px;padding:22px 18px 22px 0;border-bottom:1px solid var(--divider)}
+.facts__list b{font-family:var(--serif);font-weight:400;font-size:clamp(2.6rem,5vw,4rem);line-height:1;letter-spacing:-.03em;color:var(--forest)}
+.facts__list span{color:var(--muted);font-size:var(--small);max-width:20ch}
+
+/* off the clock */
+.offclock{padding:0 0 clamp(96px,12vw,160px)}
+.offclock__grid{display:grid;gap:clamp(32px,5vw,80px)}
+@media (min-width:900px){.offclock__grid{grid-template-columns:1fr 1fr;align-items:start}}
+.offclock__list{margin:0;border-top:1px solid var(--fg)}
+.offclock__list div{display:grid;grid-template-columns:minmax(120px,.8fr) 1.2fr;gap:16px;padding:18px 0;border-bottom:1px solid var(--divider);align-items:baseline}
+.offclock__list dt{font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.offclock__list dd{margin:0;font-family:var(--serif);font-size:1.35rem;letter-spacing:-.01em}
+@media (prefers-reduced-motion:reduce){.js .ring-ch__pic{opacity:1;translate:none;transition:none}}
