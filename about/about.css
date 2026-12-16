@@ -109,6 +109,8 @@ html.page-about .nav:not(.is-scrolled) .nav__bar{background:transparent;border-c
 .ring-ch__pic{margin:10px 0 0;width:min(100%,340px);background:#FBF9F4;padding:10px 10px 0;box-shadow:0 14px 30px rgba(42,42,40,.12);transform:rotate(-1.5deg)}
 .ring-ch:nth-child(even) .ring-ch__pic{transform:rotate(1.5deg)}
 .ring-ch__pic img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.ring-ch__pic--tall{width:min(100%,260px)}
+.ring-ch__pic--tall img{aspect-ratio:4/5}
 .ring-ch__pic figcaption{font-family:var(--mono);font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);padding:10px 2px 12px}
 .js .ring-ch__pic{opacity:0;translate:0 14px;transition:opacity .7s var(--ease),translate .7s var(--ease)}
 .js .ring-ch.is-on .ring-ch__pic{opacity:1;translate:0 0}
