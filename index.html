@@ -1,7 +1,7 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="no-js" data-palette="olive">
 <head>
-  <!-- Google tag (gtag.js) -->
+    <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-8K06S8YCWJ"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -9,39 +9,55 @@
     gtag('js', new Date());
     gtag('config', 'G-8K06S8YCWJ');
   </script>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>St. Louis Web Design &amp; Website Redesign | jnuru.studio</title>
-  <meta
-    name="description"
-    content="Independent St. Louis web design studio. Calm, modern websites and redesigns for small businesses on Framer, Shopify, or hand-coded. Fixed scope, you own everything."
-  />
-  <meta property="og:title" content="St. Louis Web Design &amp; Website Redesign | jnuru.studio" />
-  <meta
-    property="og:description"
-    content="Calm, modern websites and redesigns for St. Louis small businesses. Built on the platform that fits: Framer, Shopify, or hand-coded. You own everything."
-  />
-  <meta property="og:locale" content="en_US" />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>St. Louis Web Design, Website Redesign &amp; Branding | jnuru.studio</title>
+  <meta name="description" content="Independent St. Louis web design studio. Websites, redesigns, Shopify stores and brand identity for small businesses, with fixed prices and Tambran hosting and care from $25/month." />
+  <link rel="canonical" href="https://jnuru.studio/" />
+  <meta property="og:title" content="St. Louis Web Design, Website Redesign &amp; Branding | jnuru.studio" />
+  <meta property="og:description" content="Brands and websites that feel alive. Designed and built in Overland, St. Louis." />
   <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
   <meta property="og:url" content="https://jnuru.studio/" />
   <meta property="og:image" content="https://res.cloudinary.com/drnccrw0a/image/upload/v1771969222/AdobeStock_1584645119_okv4j8.jpg" />
-  <link rel="canonical" href="https://jnuru.studio/" />
+  <meta name="theme-color" content="#F4F0E6" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&amp;family=Work+Sans:wght@300;400;500;600&amp;family=JetBrains+Mono:wght@400&amp;display=swap" />
+  <link rel="stylesheet" href="/home.css" />
+  <script>
+    /* JS on + decide the intro BEFORE first paint (no flash of the final state).
+       Plays once per session; ?intro=1 forces a replay; reduced motion skips it. */
+    (function (d) {
+      var c = d.documentElement.classList; c.replace("no-js", "js");
+      try {
+        var force = /[?&]intro=1\b/.test(location.search);
+        var reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+        if (!reduce && (force || !sessionStorage.getItem("jnuru_intro"))) {
+          c.add("intro"); sessionStorage.setItem("jnuru_intro", "1");
+        }
+      } catch (e) {}
+    })(document);
+  </script>
 
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "ProfessionalService",
+  "@type": [
+    "ProfessionalService",
+    "LocalBusiness"
+  ],
   "@id": "https://jnuru.studio/#studio",
   "name": "Jnuru Studio",
   "alternateName": "jnuru.studio",
   "url": "https://jnuru.studio/",
   "email": "hello@jnuru.studio",
   "priceRange": "$$",
-  "image": "https://res.cloudinary.com/drnccrw0a/image/upload/v1771969222/AdobeStock_1584645119_okv4j8.jpg",
-  "description": "Independent web design studio in St. Louis building websites, website redesigns, and Shopify stores for small businesses and founders.",
+  "description": "Independent St. Louis brand and web design studio. Brand identity, website design and build, Shopify stores, and website care for small businesses and founders.",
   "address": {
     "@type": "PostalAddress",
-    "addressLocality": "St. Louis",
+    "addressLocality": "Overland",
     "addressRegion": "MO",
     "addressCountry": "US"
   },
@@ -67,20 +83,34 @@
     "@type": "Person",
     "@id": "https://jnuru.studio/about/#jnuru",
     "name": "Jnuru Goodwin",
-    "jobTitle": "Web Designer & UI/UX Designer"
+    "jobTitle": "Brand & Web Designer"
   },
   "knowsAbout": [
+    "brand identity",
+    "logo design",
     "web design",
     "website redesign",
-    "UI/UX design",
-    "SEO",
-    "Framer",
     "Shopify",
-    "front-end development",
-    "design systems",
+    "SEO",
     "business photography"
   ],
   "makesOffer": [
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Brand Identity",
+        "url": "https://jnuru.studio/#packages"
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Website Design & Launch",
+        "url": "https://jnuru.studio/#packages"
+      }
+    },
     {
       "@type": "Offer",
       "itemOffered": {
@@ -93,24 +123,16 @@
       "@type": "Offer",
       "itemOffered": {
         "@type": "Service",
-        "name": "Website Design & Launch",
-        "url": "https://jnuru.studio/#services"
-      }
-    },
-    {
-      "@type": "Offer",
-      "itemOffered": {
-        "@type": "Service",
         "name": "Shopify Store Setup",
-        "url": "https://jnuru.studio/#services"
+        "url": "https://jnuru.studio/#packages"
       }
     },
     {
       "@type": "Offer",
       "itemOffered": {
         "@type": "Service",
-        "name": "Website Care Plans",
-        "url": "https://jnuru.studio/care/"
+        "name": "Tambran hosting and care",
+        "url": "https://jnuru.studio/tambran/"
       }
     }
   ],
@@ -120,7 +142,6 @@
   ]
 }
   </script>
-
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -131,7 +152,7 @@
       "name": "How much does a website cost?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Most jnuru.studio projects land between $2,500 and $8,000. Focused launch sites start at $2,500, full redesigns and Shopify builds typically run $4,000 to $8,000, and larger scopes are quoted from $8,000 up. Every project starts with a written plan and a fixed price before any design begins, so the number you approve is the number you pay."
+        "text": "Launch sites (4 to 5 pages) are $2,500, growth sites (6 to 8 pages) are $3,500, and Shopify stores and full redesigns start at $5,000. Bigger custom builds are quoted from $8,000. Every project starts with a written plan and a fixed price, with 50% to start, so the number you approve is the number you pay."
       }
     },
     {
@@ -139,7 +160,7 @@
       "name": "How long does a website redesign take?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Most redesigns take 3 to 6 weeks from blueprint to launch. The blueprint session happens in week one, you see real designed pages before anything is built, and you get a walkthrough at handoff so you can update the site yourself."
+        "text": "Most redesigns take 3 to 6 weeks from blueprint to launch. The blueprint session happens in week one, and you see real designed pages before anything is built."
       }
     },
     {
@@ -152,10 +173,10 @@
     },
     {
       "@type": "Question",
-      "name": "Can I update the website myself after launch?",
+      "name": "Who updates the website after launch?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Every build is handed off with a walkthrough so you can edit text, swap images, and publish on your own. You own the domain, the site, and everything in it. If you'd rather not deal with it, a monthly care plan from $25 covers hosting and edits, and I make the changes for you."
+        "text": "I do. On Tambran you text me the change and I take care of it, so you never have to log in, learn a dashboard or worry about the website. You run your business, I handle the site."
       }
     },
     {
@@ -163,7 +184,7 @@
       "name": "What platforms do you build on?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Whichever fits the business: Framer for most service businesses, Shopify for stores, and hand-coded HTML, CSS, and JavaScript when the project needs custom behavior. You are never locked into a platform because it is the only one I sell."
+        "text": "Most sites go on Tambran, my own setup: hand-built, fast, and hosted and looked after by me. If you'd rather be on Framer, Shopify, WordPress or something else, I'll build it there and hand it over, with flat-rate fixes after launch."
       }
     },
     {
@@ -179,497 +200,320 @@
       "name": "Do you host websites and handle updates after launch?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Care plans start at $25 a month and cover hosting, SSL, backups, monitoring, and a set amount of edit time. Text or email the change and it gets done. Cancel anytime and you keep your full site code."
+        "text": "Yes, through Tambran. Plans are $25, $65 or $100 a month, with custom plans for bigger needs, and cover hosting, SSL, backups, a monthly health check and text-me fixes. Cancel anytime. If you ever want to move your site somewhere else, I hand over the full code."
       }
     }
   ]
 }
   </script>
-
-  <script>
-    try {
-      if (sessionStorage.getItem("jnuru_seen") || matchMedia("(prefers-reduced-motion: reduce)").matches) {
-        document.documentElement.classList.add("no-loader");
-      } else {
-        document.documentElement.classList.add("loader-lock");
-      }
-    } catch (e) {}
-  </script>
-  <link rel="stylesheet" href="styles.css" />
 </head>
-
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<!-- Intro letterbox bars (decorative, never block clicks; only visible while html.intro is animating) -->
+<div class="letterbox" aria-hidden="true"><i></i><i></i></div>
 
-  <!-- loading screen -->
-  <div class="loader" data-loader aria-hidden="true">
-    <div class="loader__panels"><span></span><span></span><span></span><span></span></div>
-    <div class="loader__ghost" aria-hidden="true"><span data-loader-ghost>0</span></div>
-    <div class="loader__inner">
-      <p class="loader__brand">jnuru.studio</p>
-      <p class="loader__meta">systems • form • reason</p>
-      <div class="loader__line"><div class="loader__bar" data-loader-bar></div></div>
-      <p class="loader__count"><span data-loader-count>0</span></p>
-    </div>
+<!-- ============ NAV (slim, sticky, CTA always visible) ============ -->
+<header class="nav" id="top">
+  <div class="nav__bar">
+    <a class="nav__brand" href="#top" aria-label="jnuru.studio, back to top">jnuru<span>.studio</span></a>
+    <nav class="nav__links" id="navLinks" aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#packages">Packages</a>
+      <a href="#faq">FAQ</a>
+      <a href="/tambran/">Tambran</a>
+      <a href="/about/">About</a>
+    </nav>
+    <a class="btn btn--forest btn--sm nav__cta" href="#contact">Start a project</a>
+    <button class="nav__menu" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
   </div>
-  <header class="site-header">
-    <div class="wrap">
-      <div class="topbar">
-        <div class="brand">
-          <a class="brand__name" href="/">jnuru.studio</a>
-          <p class="brand__meta">systems • form • reason</p>
-        </div>
+</header>
 
-        <nav class="nav">
-          <a href="#work">Work</a>
-          <a href="#services">Services</a>
-          <a href="services/website-redesign/">Redesigns</a>
-          <a href="care/">Care</a>
-          <a href="about/">About</a>
-          <a href="blog/">Blog</a>
-          <a href="#contact">Contact</a>
-          <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle theme">
-            <span aria-hidden="true">◐</span>
-          </button>
-        </nav>
+<main id="main">
+
+  <!-- ============ 1. HERO · living sky ============ -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero__sky" aria-hidden="true">
+      <div class="hero__photo" data-parallax style="--hero-pos:50% 84%;--hero-pos-m:62% 90%">
+        <picture class="hero__pic"><source srcset="/assets/home/sky-2.webp" type="image/webp" /><img src="/assets/home/sky-2.jpg" alt="" width="2400" height="3600" fetchpriority="high" decoding="async" /></picture>
+      </div>
+      <div class="hero__veil"></div>
+      <div class="hero__grain"></div>
+    </div>
+
+    <div class="hero__content">
+      <p class="label hero__label">( Brand &amp; web design · St. Louis )</p>
+      <h1 class="hero__title" id="hero-title"><span class="hero__t1">Make it feel</span> <em class="hero__alive"><span class="sr-only">alive.</span><svg class="alive-svg" viewBox="0 0 270 130" aria-hidden="true" focusable="false" fill="none">
+          <!-- One continuous centerline stroke for "alive" (hand-authored cubic Béziers, no font outline). Dots are separate so they can pop in last. -->
+          <path class="alive-line" pathLength="1" d="M56 68 C50 58 38 58 28 64 C16 72 10 90 20 102 C28 111 44 106 54 90 C57 84 58 76 56 68 C56 84 56 100 66 108 C74 113 82 100 90 80 C96 60 100 42 106 31 C109 24 117 25 116 35 C114 52 104 74 102 92 C101 104 106 110 114 109 C122 108 128 100 134 90 C138 84 142 82 142 88 C142 98 140 108 150 109 C158 109 164 98 168 86 C172 82 176 96 182 108 C186 112 190 104 198 86 C202 80 208 82 212 88 C222 94 232 92 236 82 C240 70 228 60 215 65 C202 71 198 96 208 106 C216 114 232 108 246 96" />
+          <circle class="alive-dot alive-dot--i" cx="141" cy="66" r="3.6" />
+          <circle class="alive-dot alive-dot--p" cx="258" cy="106" r="3.9" />
+        </svg></em></h1>
+      <p class="hero__sub">Websites, redesigns and brands for St. Louis small businesses, designed and built by Jnuru Goodwin.</p>
+      <div class="hero__actions">
+        <a class="btn btn--forest" href="#contact">Start a project <span aria-hidden="true">→</span></a>
+        <a class="link" href="#work">See the work</a>
       </div>
     </div>
-  </header>
 
-  <main>
-    <!-- HERO -->
-    <section class="hero">
-      <div
-        class="hero__media"
-        role="img"
-        aria-label="Architectural wall with soft shadows"
-        style="background-image: url('https://res.cloudinary.com/drnccrw0a/image/upload/v1771969222/AdobeStock_1584645119_okv4j8.jpg');">
+    <div class="hero__foot">
+      <span class="label">Overland, St. Louis</span>
+      <a class="hero__scroll" href="#approach" aria-label="Scroll to next section"><span class="label">Scroll</span><i aria-hidden="true"></i></a>
+      <span class="label"><span class="dot" aria-hidden="true"></span><span id="clock">St. Louis</span></span>
+    </div>
+  </section>
+
+  <!-- ============ 2. HOW I THINK · a breath between the sky and the work ============ -->
+  <section class="think" id="approach" aria-labelledby="think-title">
+    <div class="wrap think__grid">
+      <div class="think__head" data-reveal>
+        <p class="label">( 01 ) How I think</p>
+        <h2 class="think__title" id="think-title">Start with the why. <em>Cut what gets in the way.</em></h2>
+        <p class="think__sub">Your website is your business online. Colors and logos are the fun part. Getting the message right is the important part.</p>
+      </div>
+      <ol class="think__list">
+        <li data-reveal><span class="think__n">01</span><div><h3>Start with your why</h3><p>Before colors or logos, I want to know why you do what you do. That's how we find your customers, and the fun stuff comes easy after that.</p></div></li>
+        <li data-reveal><span class="think__n">02</span><div><h3>Simple as getting coffee</h3><p>Getting coffee takes a few easy steps. Your site should too. If something doesn't help people call, book or buy, it goes.</p></div></li>
+        <li data-reveal><span class="think__n">03</span><div><h3>Honest, not harsh</h3><p>I'll show you what isn't working on your current site and why, without tearing down what you built.</p></div></li>
+        <li data-reveal><span class="think__n">04</span><div><h3>Done when it's clear</h3><p>It's your site, so it's done when you love it, and when I can move through it start to finish without anything slowing me down.</p></div></li>
+      </ol>
+    </div>
+    <p class="think__next label" data-reveal>Here's what that looks like <span aria-hidden="true">↓</span></p>
+  </section>
+
+  <!-- ============ 3. SELECTED WORK · one-section carousel ============
+       Native scroll-snap track (swipe / trackpad), mouse drag, arrow buttons, ←/→ keys. The active slide
+       blooms gray → colour; brand colours live only inside the device frames. Mock sites: mock-sites/. Copy in [brackets] is placeholder. -->
+  <section class="work" id="work" aria-labelledby="work-title" data-theme="charcoal" data-nav-dark>
+    <div class="wrap work__head">
+      <div>
+        <p class="work__label">( 02 ) Now showing</p>
+        <h2 class="work__h" id="work-title">Selected <em>work</em></h2>
+      </div>
+      <div class="work__ctrl">
+        <p class="work__count" aria-live="polite"><b id="workNow">01</b> / <span>03</span></p>
+        <div class="work__bar" aria-hidden="true"><i id="workBar"></i></div>
+        <div class="work__dots" role="group" aria-label="Choose project"><button type="button" data-go="0" aria-label="Project 1" aria-current="true"></button><button type="button" data-go="1" aria-label="Project 2"></button><button type="button" data-go="2" aria-label="Project 3"></button></div>
+        <button class="work__arrow" type="button" data-dir="-1" aria-label="Previous project" aria-controls="workTrack"><span aria-hidden="true">←</span></button>
+        <button class="work__arrow" type="button" data-dir="1" aria-label="Next project" aria-controls="workTrack"><span aria-hidden="true">→</span></button>
+      </div>
+    </div>
+    <ul class="work__track" id="workTrack" tabindex="0" aria-roledescription="carousel" aria-label="Selected work, use left and right arrow keys">
+        <li class="work__slide is-active" id="case-1" style="--glow:236,98,110" aria-roledescription="slide" aria-label="1 of 3: Joyful Songhouse">
+          <div class="work__stage" aria-hidden="true">
+            <div class="bw"><div class="bw__bar" aria-hidden="true"><i></i><i></i><i></i><span class="bw__url">joyfulsonghouse.com</span></div><div class="bw__view"><img src="/assets/home/work/songhouse-scroll.webp" alt="" width="1200" height="1500" loading="eager" decoding="async" draggable="false" /></div></div>
+            <div class="ph ph--real"><img class="ph__mock" src="/assets/home/work/songhouse-phone.webp" alt="" width="640" height="1285" loading="lazy" decoding="async" draggable="false" /></div>
+          </div>
+          <div class="work__meta">
+            <div><p class="work__cat">Website · Kids music · YouTube channel</p><h3 class="work__title">Joyful <em>Songhouse</em></h3></div>
+            <div><p class="work__result">A bright home for a kids songs channel: songs, videos and activities for little movers, plus a link page for socials.</p><p class="sr-only">Joyful Songhouse website shown in a browser and phone.</p><a class="work__link" href="/case-studies/joyful-songhouse/">View case <span aria-hidden="true">→</span></a></div>
+          </div>
+        </li>
+        <li class="work__slide" id="case-2" style="--glow:143,176,150" aria-roledescription="slide" aria-label="2 of 3: Rubin McClain">
+          <div class="work__stage" aria-hidden="true">
+            <div class="bw"><div class="bw__bar" aria-hidden="true"><i></i><i></i><i></i><span class="bw__url">rubinmcclain.com</span></div><div class="bw__view"><img src="/assets/home/work/rubin-scroll.webp" alt="" width="1200" height="1500" loading="lazy" decoding="async" draggable="false" /></div></div>
+            <div class="ph ph--real"><img class="ph__mock" src="/assets/home/work/rubin-phone.webp" alt="" width="640" height="1285" loading="lazy" decoding="async" draggable="false" /></div>
+          </div>
+          <div class="work__meta">
+            <div><p class="work__cat">Website · Author · Scholar</p><h3 class="work__title">Rubin <em>McClain</em></h3></div>
+            <div><p class="work__result">A home for a New Testament scholar: his books, speaking and editorial work, all in one place.</p><p class="sr-only">Rubin McClain website shown in a browser and phone.</p><a class="work__link" href="/case-studies/rubin-mcclain/">View case <span aria-hidden="true">→</span></a></div>
+          </div>
+        </li>
+        <li class="work__slide work__slide--soon" id="case-3" style="--glow:63,79,69" aria-roledescription="slide" aria-label="3 of 3: Your project">
+          <div class="work__stage" aria-hidden="true">
+            <div class="bw"><div class="bw__bar" aria-hidden="true"><i></i><i></i><i></i><span class="bw__url">yourbrand.com</span></div><div class="bw__view"><div class="wf"><div class="wf__nav"><b></b><span></span><span></span><span></span><em></em></div><div class="wf__hero"><div><p class="wf__here">Your site<br><i>here.</i></p><span class="wf__ln"></span><span class="wf__ln wf__ln--s"></span><span class="wf__btn"></span></div><div class="wf__img"></div></div><div class="wf__row"><span></span><span></span><span></span></div></div></div></div>
+            <div class="ph"><div class="ph__screen"><div class="wf wf--m"><div class="wf__nav"><b></b><em></em></div><div class="wf__img"></div><p class="wf__here">Your site<br><i>here.</i></p><span class="wf__ln"></span><span class="wf__ln wf__ln--s"></span><span class="wf__btn"></span></div></div></div>
+          </div>
+          <div class="work__meta">
+            <div><p class="work__cat">Coming soon · Your project</p><h3 class="work__title">Your brand could be <em>next.</em></h3></div>
+            <div><p class="work__result">One more seat in the theater. Let's make the next story yours.</p><a class="btn btn--light work__cta" href="#contact">Start a project <span aria-hidden="true">→</span></a></div>
+          </div>
+        </li>
+    </ul>
+  </section>
+
+  <!-- ============ 4. PACKAGES + PRICING ============ -->
+  <span id="services" class="anchor" aria-hidden="true"></span>
+  <section class="section packages" id="packages" aria-labelledby="pk-title">
+    <div class="wrap">
+      <div class="section__head" data-reveal>
+        <p class="label">( 03 ) Packages</p>
+        <h2 id="pk-title">Clear prices. <em>No guessing.</em></h2>
+        <p class="muted">Every project gets a written plan and a fixed price before I design anything. After launch, I handle the website stuff.</p>
       </div>
 
-      <div class="wrap hero__content">
-        <p class="kicker hero__kicker">INDEPENDENT WEB STUDIO • ST. LOUIS / 01</p>
-
-        <h1 class="hero__title">
-          Calm, modern web design for St. Louis small businesses.
-        </h1>
-
-        <p class="hero__sub">
-          New websites and redesigns of the one you have. Shaped with structure, restraint,
-          and a clear path to launch. Built on whichever platform fits: Framer, Shopify, or
-          hand-coded. When we're done, you own everything and you can update it yourself.
-        </p>
-
-        <div class="hero__actions">
-          <a class="hero__cta hero__cta--primary" href="#contact">Start a project →</a>
-          <a class="hero__cta" href="#work">See the work</a>
-        </div>
-      </div>
-    </section>
-
-      <!-- masthead ticker -->
-      <div class="av2-ticker" aria-hidden="true">
-        <div class="av2-ticker__track">
-          <span>CLEAR WEBSITES</span><span>•</span><span>REDESIGNS</span><span>•</span><span>CONTENT</span><span>•</span><span>STRUCTURE</span><span>•</span><span>PHOTOGRAPHY</span><span>•</span><span>ST. LOUIS</span><span>•</span>
-          <span>CLEAR WEBSITES</span><span>•</span><span>REDESIGNS</span><span>•</span><span>CONTENT</span><span>•</span><span>STRUCTURE</span><span>•</span><span>PHOTOGRAPHY</span><span>•</span><span>ST. LOUIS</span><span>•</span>
-        </div>
-      </div>
-
-    <!-- SERVICES -->
-    <section class="section services" id="services">
-      <div class="wrap">
-        <p class="kicker">SERVICES / 02</p>
-        <h2 class="display italic">Three build paths, chosen by what the business actually needs.</h2>
-
-        <p class="services__intro">
-          Most clients do not need a heavy codebase. They need a site that feels considered,
-          loads fast, and is simple enough to own after launch. When the work needs more,
-          the build can go deeper.
-        </p>
-
-        <div class="service-grid">
-          <article class="service-card">
-            <span class="card-ghost" aria-hidden="true">01</span>
-            <p class="service-card__kicker">01 / Website Redesign</p>
-            <h3 class="service-card__title">A calmer, clearer rebuild of the site you already have.</h3>
-            <p class="service-card__body">
-              Best for businesses whose current website is outdated, hard to update, or quietly
-              costing them customers. I keep what works, restructure what doesn't, and protect
-              your existing search traffic through the switch.
-            </p>
-            <ul class="service-card__list">
-              <li>Full redesign on Framer, Shopify, or hand-coded</li>
-              <li>Content and structure reworked, not just reskinned</li>
-              <li>SEO preserved through migration</li>
-              <li>Easy text and image editing after launch</li>
-            </ul>
-            <a class="service-card__link" href="services/website-redesign/">Learn about redesigns →</a>
-          </article>
-
-          <article class="service-card">
-            <span class="card-ghost" aria-hidden="true">02</span>
-            <p class="service-card__kicker">02 / Website Launch</p>
-            <h3 class="service-card__title">A refined first website the owner can update.</h3>
-            <p class="service-card__body">
-              Best for service businesses, consultants, personal brands, and founders launching
-              something new. Built on Framer or hand-coded, whichever fits. Includes lightweight
-              launch sites for early ideas: waitlists, product explainers, and prototypes.
-            </p>
-            <ul class="service-card__list">
-              <li>Modern responsive site</li>
-              <li>Easy text and image editing</li>
-              <li>Contact flow and basic SEO</li>
-              <li>On-site photography available</li>
-            </ul>
-          </article>
-
-          <article class="service-card">
-            <span class="card-ghost" aria-hidden="true">03</span>
-            <p class="service-card__kicker">03 / Shopify Store</p>
-            <h3 class="service-card__title">A store built around products, orders, and trust.</h3>
-            <p class="service-card__body">
-              For businesses selling physical or digital products that need a manageable store,
-              clear product structure, and a polished buying experience.
-            </p>
-            <ul class="service-card__list">
-              <li>Theme setup and customization</li>
-              <li>Product and collection structure</li>
-              <li>Payments, shipping, and launch basics</li>
-            </ul>
-          </article>
-
-        </div>
-
-        <p class="services__care">
-          After launch, keep it handled: <a class="service-card__link" href="care/">care plans from $25/month →</a>
-        </p>
-
-        <div class="process">
-          <p class="process__label">HOW A PROJECT RUNS</p>
-          <div class="process-grid">
-            <article class="process-step">
-              <span class="card-ghost card-ghost--step" aria-hidden="true">01</span>
-              <p class="process-step__num">Phase 1</p>
-              <h3 class="process-step__title">Blueprint</h3>
-              <p class="process-step__body">
-                One working session to map what the site needs to do, who it speaks to, and
-                what gets built. You leave with a written plan and a fixed scope. No
-                drawn-out discovery phase.
-              </p>
-            </article>
-            <article class="process-step">
-              <span class="card-ghost card-ghost--step" aria-hidden="true">02</span>
-              <p class="process-step__num">Phase 2</p>
-              <h3 class="process-step__title">Design</h3>
-              <p class="process-step__body">
-                High-fidelity design of the real pages with real content, reviewed together.
-                You see exactly what you're getting before anything is built.
-              </p>
-            </article>
-            <article class="process-step">
-              <span class="card-ghost card-ghost--step" aria-hidden="true">03</span>
-              <p class="process-step__num">Phase 3</p>
-              <h3 class="process-step__title">Build & handoff</h3>
-              <p class="process-step__body">
-                The site gets built, tested, and launched. Then a walkthrough so you can
-                update text, swap images, and publish on your own.
-              </p>
-            </article>
+      <div class="prices">
+        <p class="label prices__group">Websites</p>
+        <ul class="prices__list">
+          <li class="price__row" data-reveal>
+            <h3 class="price__h"><button type="button" class="price__btn" aria-expanded="false" aria-controls="price-1" id="price-q1">
+              <span class="price__name">Launch site</span><span class="price__blurb">4 to 5 pages, SEO basics, hosted on Tambran</span><span class="price__cost">$2,500</span><span class="faq__icon" aria-hidden="true"></span>
+            </button></h3>
+            <div class="price__more" id="price-1" role="region" aria-labelledby="price-q1"><div><ul><li>A sharp first site for a service business, founder or new idea</li><li>Designed and built for your business</li><li>Contact flow and SEO basics</li><li>Fixed price, 50% to start</li></ul><a class="link" href="#contact" data-route="website">Start a launch site <span aria-hidden="true">→</span></a></div></div>
+          </li>
+          <li class="price__row" data-reveal>
+            <h3 class="price__h"><button type="button" class="price__btn" aria-expanded="false" aria-controls="price-2" id="price-q2">
+              <span class="price__name">Growth site</span><span class="price__blurb">6 to 8 pages, content planned with you</span><span class="price__cost">$3,500</span><span class="faq__icon" aria-hidden="true"></span>
+            </button></h3>
+            <div class="price__more" id="price-2" role="region" aria-labelledby="price-q2"><div><ul><li>Everything in Launch</li><li>Room for services, work, an about page and FAQs</li><li>SEO kept when you move from an old site</li><li>Fixed price, 50% to start</li></ul><a class="link" href="#contact" data-route="website">Start a growth site <span aria-hidden="true">→</span></a></div></div>
+          </li>
+          <li class="price__row" data-reveal>
+            <h3 class="price__h"><button type="button" class="price__btn" aria-expanded="false" aria-controls="price-3" id="price-q3">
+              <span class="price__name">Store or redesign</span><span class="price__blurb">A Shopify store, or a full rebuild of your site</span><span class="price__cost"><small>from</small> $5,000</span><span class="faq__icon" aria-hidden="true"></span>
+            </button></h3>
+            <div class="price__more" id="price-3" role="region" aria-labelledby="price-q3"><div><ul><li>Shopify theme, products, payments and shipping</li><li>Content reworked, not just reskinned</li><li>Bigger custom builds quoted from $8,000</li><li>Hosting and updates handled after launch</li></ul><a class="link" href="#contact" data-route="website">Talk scope <span aria-hidden="true">→</span></a></div></div>
+          </li>
+        </ul>
+        <p class="label prices__group">Brand</p>
+        <ul class="prices__list">
+          <li class="price__row" data-reveal>
+            <h3 class="price__h"><button type="button" class="price__btn" aria-expanded="false" aria-controls="price-4" id="price-q4">
+              <span class="price__name">Full identity</span><span class="price__blurb">Logo suite, color, type and guidelines</span><span class="price__cost"><small>from</small> $5,000</span><span class="faq__icon" aria-hidden="true"></span>
+            </button></h3>
+            <div class="price__more" id="price-4" role="region" aria-labelledby="price-q4"><div><ul><li>Moodboard and concept directions</li><li>Logo suite, color and type</li><li>Brand guidelines</li><li>Social templates and pitch visuals</li></ul><a class="link" href="#contact" data-route="brand">Build my identity <span aria-hidden="true">→</span></a></div></div>
+          </li>
+          <li class="price__row" data-reveal>
+            <h3 class="price__h"><button type="button" class="price__btn" aria-expanded="false" aria-controls="price-5" id="price-q5">
+              <span class="price__name">Brand + website</span><span class="price__blurb">Everything, designed together</span><span class="price__cost"><small>from</small> $8,000</span><span class="faq__icon" aria-hidden="true"></span>
+            </button></h3>
+            <div class="price__more" id="price-5" role="region" aria-labelledby="price-q5"><div><ul><li>Full identity</li><li>Website designed and built</li><li>Photography direction</li><li>Launch support</li></ul><a class="link" href="#contact" data-route="brand">Do both <span aria-hidden="true">→</span></a></div></div>
+          </li>
+        </ul>
+        <div class="ways" data-reveal>
+          <p class="label ways__label">Two ways to run it</p>
+          <div class="ways__grid">
+            <div class="way way--tambran">
+              <h3 class="way__h"><span class="price__markwrap"><svg class="price__mark" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 871 762"><path fill="currentColor" fill-rule="evenodd" d="M572.0 31.2C559.3 26.8 547.5 23.0 533.5 19.3C519.5 15.6 502.2 11.7 488.0 9.0C473.8 6.3 461.5 4.5 448.0 3.0C434.5 1.5 419.7 0.5 407.0 0.0C394.3 -0.5 381.2 -0.2 372.0 0.0C362.8 0.2 358.8 0.5 352.0 1.0C345.2 1.5 341.5 1.6 331.5 3.0C321.5 4.4 304.6 6.8 292.0 9.3C279.4 11.8 267.5 14.9 256.0 18.2C244.5 21.5 232.3 25.8 223.0 29.2C213.7 32.6 206.0 36.0 200.0 38.6C194.0 41.2 195.0 40.5 187.0 44.7C179.0 48.9 163.2 56.9 152.0 63.6C140.8 70.3 127.4 79.4 119.5 84.8C111.6 90.2 110.9 90.8 104.5 95.8C98.1 100.8 86.6 110.3 81.0 115.0C75.4 119.7 75.9 119.2 71.0 124.0C66.1 128.8 58.4 135.8 51.5 143.5C44.6 151.2 34.4 164.1 29.4 170.5C24.4 176.9 23.0 179.6 21.6 182.0C20.2 184.4 20.7 184.3 20.8 185.0C20.9 185.7 21.6 186.0 22.0 186.2C22.4 186.5 21.9 186.8 23.5 186.5C25.1 186.2 28.2 185.6 31.5 184.3C34.8 183.0 39.5 180.8 43.0 178.9C46.5 177.0 49.2 175.2 52.5 172.6C55.8 170.0 57.7 169.3 63.0 163.0C68.3 156.7 78.2 142.6 84.5 135.0C90.8 127.4 95.8 122.4 101.0 117.5C106.2 112.6 111.2 108.7 115.5 105.3C119.8 101.9 121.1 100.8 126.5 97.3C131.9 93.8 139.2 88.8 148.0 84.1C156.8 79.4 169.2 73.3 179.0 69.1C188.8 64.9 197.7 61.9 207.0 58.8C216.3 55.8 224.2 53.4 235.0 50.8C245.8 48.2 259.7 45.4 271.5 43.5C283.3 41.6 295.2 40.4 306.0 39.5C316.8 38.6 325.9 38.2 336.5 38.0C347.1 37.8 359.6 38.1 369.5 38.5C379.4 38.9 385.4 39.3 396.0 40.5C406.6 41.7 420.8 43.4 433.0 45.5C445.2 47.6 456.4 49.8 469.0 52.8C481.6 55.8 495.9 59.8 508.5 63.7C521.1 67.6 532.3 71.6 544.5 76.3C556.7 81.0 571.7 87.6 581.5 92.1C591.3 96.6 596.5 99.4 603.5 103.1C610.5 106.8 614.8 108.8 623.5 114.1C632.2 119.4 647.9 129.4 656.0 134.8C664.1 140.2 666.2 141.8 672.0 146.3C677.8 150.8 683.2 154.8 691.0 161.5C698.8 168.2 710.5 178.7 718.5 186.5C726.5 194.3 731.6 199.8 739.0 208.5C746.4 217.2 756.6 230.2 762.7 238.5C768.8 246.8 772.3 253.1 775.7 258.5C779.1 263.9 779.3 263.8 782.9 271.0C786.5 278.2 793.3 291.4 797.5 301.5C801.7 311.6 805.8 324.0 808.2 331.5C810.7 339.0 810.8 340.5 812.2 346.5C813.6 352.5 815.3 359.5 816.5 367.5C817.7 375.5 819.0 385.3 819.5 394.5C820.0 403.7 819.7 415.8 819.5 422.5C819.3 429.2 819.5 427.7 818.5 435.0C817.5 442.3 814.9 458.2 813.2 466.5C811.5 474.8 809.8 479.9 808.3 485.0C806.8 490.1 806.7 490.8 804.3 497.0C801.9 503.2 796.9 515.7 793.8 522.5C790.7 529.3 789.0 532.4 785.9 538.0C782.8 543.6 778.4 550.9 775.2 556.0C772.0 561.1 770.5 563.4 766.7 568.5C762.9 573.6 756.9 581.2 752.5 586.5C748.1 591.8 745.4 594.9 740.5 600.0C735.6 605.1 728.8 611.8 723.0 617.0C717.2 622.2 711.3 626.9 706.0 631.1C700.7 635.3 696.6 638.3 691.0 642.2C685.4 646.1 678.2 650.7 672.5 654.2C666.8 657.7 663.2 659.9 656.5 663.4C649.8 666.9 639.5 672.1 632.5 675.4C625.5 678.7 620.7 680.8 614.5 683.4C608.3 686.0 604.3 687.7 595.5 690.8C586.7 693.9 570.8 699.0 561.5 701.8C552.2 704.6 548.0 705.7 539.5 707.7C531.0 709.7 520.3 712.1 510.5 714.0C500.7 715.9 489.6 717.7 480.5 719.0C471.4 720.3 464.7 721.2 456.0 722.0C447.3 722.8 435.9 723.6 428.5 724.0C421.1 724.4 419.8 724.5 411.5 724.5C403.2 724.5 390.2 724.6 379.0 724.0C367.8 723.4 354.0 722.2 344.0 721.0C334.0 719.8 327.3 718.5 319.0 717.0C310.7 715.5 301.8 713.6 294.0 711.7C286.2 709.8 278.7 707.8 272.0 705.8C265.3 703.8 261.0 702.4 254.0 699.8C247.0 697.2 239.6 694.8 230.0 690.4C220.4 686.0 206.8 679.4 196.5 673.5C186.2 667.6 175.6 660.5 168.0 655.2C160.4 650.0 156.7 646.7 151.0 642.0C145.3 637.3 139.2 631.9 134.0 627.0C128.8 622.1 124.8 617.8 120.0 612.5C115.2 607.2 109.9 600.8 105.4 595.0C100.9 589.2 96.7 583.2 93.2 578.0C89.7 572.8 88.5 571.2 84.6 564.0C80.7 556.8 73.6 542.9 70.0 535.0C66.4 527.1 64.9 522.5 62.8 516.5C60.7 510.5 59.1 505.8 57.3 499.0C55.5 492.2 53.6 485.0 52.0 475.5C50.4 466.0 48.7 452.0 48.0 442.0C47.3 432.0 47.8 422.1 48.0 415.5C48.2 408.9 48.3 408.3 49.0 402.5C49.7 396.7 50.8 387.6 52.0 380.5C53.2 373.4 54.8 366.3 56.3 360.0C57.9 353.7 59.5 348.2 61.3 342.5C63.1 336.8 64.6 332.0 67.2 325.5C69.8 319.0 73.6 310.0 76.6 303.5C79.7 297.0 82.8 291.4 85.5 286.5C88.2 281.6 89.9 278.6 92.8 274.0C95.7 269.4 98.7 264.7 102.8 259.0C106.9 253.3 113.1 245.3 117.5 240.0C121.9 234.7 124.4 231.8 129.0 227.0C133.6 222.2 140.0 216.0 145.0 211.5C150.0 207.0 154.8 203.3 159.0 199.9C163.2 196.5 165.9 194.4 170.5 191.3C175.1 188.2 181.8 184.0 186.5 181.1C191.2 178.2 193.8 176.8 199.0 174.1C204.2 171.4 211.3 167.8 217.5 165.1C223.7 162.4 229.5 160.1 236.0 157.7C242.5 155.3 247.3 153.3 256.5 150.8C265.7 148.3 282.2 144.4 291.0 142.5C299.8 140.6 303.2 140.3 309.5 139.5C315.8 138.7 320.4 137.9 329.0 137.5C337.6 137.1 350.9 136.7 361.0 137.0C371.1 137.3 380.4 138.2 389.5 139.5C398.6 140.8 408.5 143.1 415.5 144.8C422.5 146.5 426.6 148.0 431.5 149.7C436.4 151.4 440.2 152.9 445.0 155.1C449.8 157.3 456.2 160.7 460.5 163.1C464.8 165.5 467.3 167.2 471.0 169.8C474.7 172.4 479.6 176.1 482.5 178.5C485.4 180.9 487.4 182.8 488.5 184.0C489.6 185.2 491.6 183.7 489.1 185.5C486.6 187.3 481.2 189.3 473.5 194.8C465.8 200.2 449.5 213.7 443.0 218.2C436.5 222.7 436.8 221.1 434.5 221.8C432.2 222.5 432.6 222.7 429.5 222.5C426.4 222.3 419.8 221.6 416.0 220.8C412.2 219.9 410.2 218.8 407.0 217.4C403.8 216.0 403.2 216.0 397.0 212.2C390.8 208.4 376.2 198.4 369.5 194.6C362.8 190.8 360.8 190.5 357.0 189.2C353.2 187.9 350.1 187.4 346.5 187.0C342.9 186.6 338.9 186.7 335.5 187.0C332.1 187.3 328.8 188.2 326.0 188.9C323.2 189.6 322.0 189.9 319.0 191.2C316.0 192.5 311.6 194.6 308.0 196.6C304.4 198.6 300.9 200.9 297.5 203.3C294.1 205.7 291.0 208.0 287.5 211.0C284.0 214.0 279.9 217.8 276.5 221.5C273.1 225.2 269.9 229.4 267.3 233.0C264.7 236.6 263.2 239.1 261.0 243.0C258.8 246.9 256.4 251.4 254.1 256.5C251.8 261.6 248.5 270.4 247.1 273.5C245.7 276.6 246.1 275.0 245.5 275.4C244.9 275.8 248.2 276.4 243.5 276.0C238.8 275.6 224.4 273.5 217.5 273.0C210.6 272.5 207.2 272.6 202.0 273.0C196.8 273.4 191.8 274.0 186.5 275.3C181.2 276.6 175.1 278.4 170.0 280.6C164.9 282.8 161.5 284.6 156.0 288.3C150.5 291.9 142.1 298.2 137.0 302.5C131.9 306.8 129.3 309.8 125.5 314.0C121.7 318.2 117.0 324.2 114.3 328.0C111.6 331.8 111.4 331.9 109.1 336.5C106.8 341.1 102.7 350.0 100.7 355.5C98.7 361.0 98.0 363.7 96.9 369.5C95.8 375.3 94.5 384.0 94.0 390.5C93.5 397.0 93.8 402.8 94.0 408.5C94.2 414.2 94.5 418.3 95.5 425.0C96.5 431.7 98.1 441.1 99.8 448.5C101.5 455.9 103.5 462.6 105.7 469.5C107.9 476.4 110.5 483.6 113.1 490.0C115.7 496.4 117.4 500.6 121.1 508.0C124.8 515.4 130.4 526.4 135.1 534.5C139.8 542.6 144.4 549.5 149.3 556.5C154.2 563.5 158.8 569.7 164.5 576.5C170.2 583.3 177.8 591.7 183.5 597.5C189.2 603.3 193.1 606.8 198.5 611.5C203.9 616.2 209.7 620.9 216.0 625.6C222.3 630.3 229.8 635.5 236.5 639.7C243.2 643.9 250.2 647.8 256.0 650.8C261.8 653.8 263.9 655.0 271.0 657.9C278.1 660.8 291.7 665.9 298.5 668.3C305.3 670.7 306.5 670.8 312.0 672.2C317.5 673.6 325.0 675.3 331.5 676.5C338.0 677.7 344.6 678.8 351.0 679.5C357.4 680.2 363.7 680.7 370.0 681.0C376.3 681.3 382.8 681.6 389.0 681.5C395.2 681.4 401.2 681.0 407.5 680.5C413.8 680.0 420.2 679.3 426.5 678.5C432.8 677.7 438.9 676.7 445.5 675.5C452.1 674.3 459.5 672.8 466.0 671.2C472.5 669.7 475.6 669.0 484.5 666.2C493.4 663.4 509.6 658.0 519.5 654.3C529.4 650.6 536.5 647.3 544.0 643.9C551.5 640.5 556.1 638.4 564.5 633.9C572.9 629.4 586.7 621.4 594.5 616.7C602.3 612.0 604.6 610.5 611.5 605.7C618.4 600.9 627.3 594.6 636.0 587.7C644.7 580.8 654.5 572.9 663.5 564.5C672.5 556.1 681.9 546.7 690.0 537.5C698.1 528.3 706.7 516.9 712.2 509.5C717.7 502.1 719.8 498.4 723.2 493.0C726.6 487.6 729.6 482.2 732.4 477.0C735.2 471.8 737.6 466.8 740.0 461.5C742.4 456.2 744.7 450.8 746.8 445.0C748.9 439.2 750.8 434.4 752.8 427.0C754.8 419.6 757.5 409.0 759.0 400.5C760.5 392.0 761.5 384.1 762.0 376.0C762.5 367.9 762.5 359.8 762.0 352.0C761.5 344.2 759.8 334.8 758.7 329.0C757.7 323.2 756.8 321.1 755.7 317.5C754.6 313.9 753.4 310.8 752.0 307.5C750.6 304.2 749.0 300.8 747.5 298.0C746.0 295.2 744.8 293.2 743.2 291.0C741.6 288.8 740.0 286.6 738.0 284.5C736.0 282.4 733.2 280.0 731.0 278.4C728.8 276.8 727.0 275.7 725.0 274.7C723.0 273.7 722.2 273.1 719.0 272.2C715.8 271.3 709.3 270.0 705.5 269.5C701.7 269.0 699.4 269.2 696.0 269.5C692.6 269.8 691.8 269.5 685.0 271.0C678.2 272.5 661.8 277.1 655.0 278.7C648.2 280.3 647.9 280.3 644.0 280.5C640.1 280.7 634.5 280.1 631.5 279.7C628.5 279.3 628.2 279.0 626.0 278.0C623.8 277.0 620.7 275.6 618.0 273.8C615.3 272.0 612.4 269.5 610.0 267.0C607.6 264.5 606.5 263.5 603.8 259.0C601.1 254.5 597.0 247.1 593.6 240.0C590.2 232.9 586.8 223.8 583.4 216.5C580.1 209.2 576.8 202.3 573.5 196.0C570.2 189.7 567.0 184.1 563.3 178.5C559.6 172.9 556.0 167.8 551.5 162.5C547.0 157.2 540.8 150.6 536.5 146.5C532.2 142.4 530.8 141.3 526.0 137.8C521.2 134.3 513.2 128.9 507.5 125.6C501.8 122.3 498.2 120.6 492.0 118.0C485.8 115.4 477.4 112.3 470.5 110.2C463.6 108.1 457.3 106.7 450.5 105.3C443.7 103.9 436.1 102.8 429.5 102.0C422.9 101.2 417.2 100.8 411.0 100.5C404.8 100.2 400.5 99.8 392.0 100.0C383.5 100.2 368.8 101.2 360.0 102.0C351.2 102.8 346.5 103.8 339.5 105.0C332.5 106.2 325.9 107.4 318.0 109.3C310.1 111.2 300.8 113.5 292.0 116.2C283.2 118.9 273.7 122.1 265.5 125.2C257.3 128.3 250.6 131.2 243.0 134.6C235.4 138.0 227.8 141.6 220.0 145.6C212.2 149.6 205.2 153.4 196.5 158.6C187.8 163.8 176.0 171.3 168.0 176.7C160.0 182.1 156.0 185.0 148.5 190.8C141.0 196.6 128.8 206.6 123.0 211.5C117.2 216.4 119.6 214.0 113.5 220.0C107.4 226.0 93.8 239.6 86.5 247.5C79.2 255.4 74.8 261.3 69.9 267.5C65.0 273.7 61.9 277.7 57.3 284.5C52.7 291.3 46.4 301.1 42.1 308.5C37.8 315.9 34.2 323.0 31.2 329.0C28.2 335.0 27.0 337.2 24.1 344.5C21.2 351.8 16.2 364.9 13.7 372.5C11.1 380.1 10.5 382.8 8.8 390.0C7.1 397.2 4.9 407.2 3.5 416.0C2.1 424.8 1.1 434.3 0.5 443.0C-0.1 451.7 -0.2 459.8 0.0 468.0C0.2 476.2 0.6 484.1 1.5 492.5C2.4 500.9 3.9 510.5 5.5 518.5C7.1 526.5 8.8 533.5 10.8 540.5C12.8 547.5 14.7 553.5 17.3 560.5C19.9 567.5 23.2 575.4 26.5 582.5C29.8 589.6 32.8 595.7 37.1 603.0C41.4 610.3 47.6 619.8 52.3 626.5C57.0 633.2 62.1 639.3 65.5 643.5C68.9 647.7 68.3 647.2 72.5 651.5C76.7 655.8 86.0 665.2 90.5 669.5C95.0 673.8 94.5 673.5 99.5 677.5C104.5 681.5 114.2 689.2 120.5 693.7C126.8 698.2 131.3 701.2 137.0 704.7C142.7 708.2 148.2 711.4 154.5 714.8C160.8 718.2 168.2 721.8 175.0 724.9C181.8 728.0 187.3 730.4 195.0 733.3C202.7 736.2 212.4 739.6 221.0 742.3C229.6 745.0 238.8 747.3 246.5 749.2C254.2 751.1 260.6 752.3 267.0 753.5C273.4 754.7 277.8 755.5 285.0 756.5C292.2 757.5 300.8 758.7 310.5 759.5C320.2 760.3 332.4 761.2 343.0 761.5C353.6 761.8 363.2 761.8 374.0 761.5C384.8 761.2 397.3 760.3 407.5 759.5C417.7 758.7 426.2 757.7 435.0 756.5C443.8 755.3 452.6 753.9 460.5 752.5C468.4 751.1 474.8 749.8 482.5 748.1C490.2 746.4 498.3 744.5 507.0 742.2C515.7 739.9 526.7 736.6 534.5 734.2C542.3 731.8 545.5 730.8 554.0 727.7C562.5 724.6 576.6 719.1 585.5 715.5C594.4 711.9 600.8 709.0 607.5 705.9C614.2 702.8 618.6 700.7 626.0 696.9C633.4 693.1 641.7 688.9 652.0 682.9C662.3 676.9 679.3 666.2 688.0 660.7C696.7 655.2 697.4 654.5 704.0 649.7C710.6 644.9 720.4 637.6 727.5 632.1C734.6 626.6 740.9 621.3 746.5 616.5C752.1 611.7 755.2 609.1 761.0 603.5C766.8 597.9 775.7 589.2 781.5 583.0C787.3 576.8 791.0 572.5 796.0 566.5C801.0 560.5 806.5 553.4 811.2 547.0C815.9 540.6 820.2 534.3 824.2 528.0C828.2 521.7 831.9 515.5 835.4 509.0C838.9 502.5 842.5 495.3 845.4 489.0C848.3 482.7 850.7 476.4 852.8 471.0C854.9 465.6 856.0 462.4 857.8 456.5C859.6 450.6 862.2 441.8 863.7 435.5C865.2 429.2 866.1 424.1 867.0 419.0C867.9 413.9 868.4 410.6 869.0 405.0C869.6 399.4 870.3 393.8 870.5 385.5C870.7 377.2 870.6 364.0 870.0 355.0C869.4 346.0 868.0 338.2 867.0 331.5C866.0 324.8 865.1 320.4 863.7 314.5C862.3 308.6 860.7 302.3 858.8 296.0C856.9 289.7 854.7 283.0 852.2 276.5C849.7 270.0 846.8 263.2 844.0 257.0C841.2 250.8 838.7 245.7 835.4 239.5C832.1 233.3 827.8 225.9 824.2 220.0C820.6 214.1 817.0 208.8 813.7 204.0C810.4 199.2 808.7 196.7 804.2 191.0C799.8 185.3 794.2 178.0 787.0 170.0C779.8 162.0 768.3 150.2 761.0 143.0C753.7 135.8 748.6 131.8 743.0 127.0C737.4 122.2 735.6 120.4 727.5 114.4C719.4 108.4 703.8 97.1 694.5 90.8C685.2 84.5 678.3 80.6 671.5 76.6C664.7 72.6 660.5 70.3 653.5 66.6C646.5 62.9 636.8 58.1 629.5 54.6C622.2 51.1 619.1 49.5 609.5 45.6C599.9 41.7 584.7 35.6 572.0 31.2ZM419.5 431.9C421.7 431.6 428.0 431.6 431.0 431.9C434.0 432.2 435.2 432.8 437.5 433.7C439.8 434.6 442.5 435.6 445.0 437.1C447.5 438.6 450.4 440.8 452.5 442.5C454.6 444.2 456.0 445.8 457.5 447.5C459.0 449.2 460.1 450.6 461.3 452.5C462.5 454.4 463.7 455.8 464.9 459.0C466.1 462.2 467.8 469.1 468.5 472.0C469.2 474.9 469.0 473.8 469.0 476.5C469.0 479.2 469.1 484.3 468.5 488.5C467.9 492.7 466.4 497.9 465.3 501.5C464.2 505.1 463.3 507.2 461.9 510.0C460.5 512.8 458.0 517.2 456.9 518.6C455.8 520.0 456.7 519.1 455.5 518.3C454.3 517.5 452.9 516.7 450.0 514.0C447.1 511.3 441.4 505.8 438.0 502.0C434.6 498.2 432.3 494.9 429.8 491.0C427.3 487.1 424.8 482.2 423.0 478.5C421.2 474.8 420.4 472.9 419.2 468.5C418.0 464.1 416.5 456.2 416.0 452.0C415.5 447.8 415.8 445.6 416.0 443.0C416.2 440.4 416.7 438.1 417.0 436.5C417.3 434.9 417.6 434.3 418.0 433.5C418.4 432.7 417.3 432.2 419.5 431.9ZM311.8 359.0C313.2 356.8 315.9 352.9 317.5 351.0C319.1 349.1 319.2 349.2 321.5 347.8C323.8 346.4 328.1 344.0 331.5 342.5C334.9 341.0 338.7 339.8 342.0 338.8C345.3 337.8 346.7 337.4 351.5 336.5C356.3 335.6 362.7 334.1 371.0 333.5C379.3 332.9 393.2 332.8 401.5 333.0C409.8 333.2 415.1 333.9 420.5 334.5C425.9 335.1 426.7 335.0 434.0 336.5C441.3 338.0 454.8 340.6 464.5 343.4C474.2 346.2 485.6 350.5 492.5 353.1C499.4 355.7 501.2 356.8 506.0 359.1C510.8 361.4 516.5 364.2 521.5 367.1C526.5 370.0 532.3 373.8 536.0 376.3C539.7 378.8 540.2 379.3 543.5 381.9C546.8 384.5 552.3 389.2 555.5 392.0C558.7 394.8 559.4 395.4 562.5 399.0C565.6 402.6 571.4 409.6 574.3 413.5C577.2 417.4 578.1 419.3 579.9 422.5C581.7 425.7 583.4 428.8 584.9 432.5C586.5 436.2 588.1 440.8 589.2 444.5C590.3 448.2 591.0 451.7 591.5 454.5C592.0 457.3 592.3 458.1 592.5 461.5C592.7 464.9 593.0 469.8 592.5 475.0C592.0 480.2 590.8 487.4 589.2 493.0C587.6 498.6 585.2 504.2 582.9 508.5C580.6 512.8 577.9 516.2 575.5 519.0C573.1 521.8 570.9 523.5 568.5 525.2C566.1 526.9 563.4 528.2 561.0 529.4C558.6 530.6 557.8 531.1 554.0 532.2C550.2 533.3 543.4 535.1 538.5 536.0C533.6 536.9 529.5 537.3 524.5 537.5C519.5 537.7 514.8 537.8 508.5 537.0C502.2 536.2 492.8 534.3 487.0 532.8C481.2 531.2 475.8 528.8 473.5 527.7C471.2 526.6 470.8 528.7 473.2 526.1C475.6 523.5 484.3 515.8 488.0 512.0C491.7 508.2 492.9 506.5 495.6 503.0C498.3 499.5 501.9 494.5 504.2 491.0C506.5 487.5 507.8 485.2 509.4 482.0C511.0 478.8 512.5 475.2 513.8 471.5C515.1 467.8 516.2 463.5 517.0 459.5C517.8 455.5 518.3 451.2 518.5 447.5C518.7 443.8 518.6 441.2 518.0 437.5C517.4 433.8 516.2 428.8 514.8 425.0C513.4 421.2 511.2 417.5 509.7 415.0C508.2 412.5 507.5 411.7 506.0 410.0C504.5 408.3 503.1 406.7 501.0 405.0C498.9 403.3 496.6 401.4 493.5 399.8C490.4 398.2 486.4 396.3 482.5 395.2C478.6 394.1 473.2 393.4 470.0 393.0C466.8 392.6 466.6 392.6 463.0 393.0C459.4 393.4 452.0 394.6 448.5 395.3C445.0 396.0 445.6 395.8 442.0 397.2C438.4 398.6 431.0 401.8 427.0 403.7C423.0 405.6 421.8 406.3 418.0 408.8C414.2 411.3 407.8 415.9 404.0 418.8C400.2 421.7 398.6 423.0 395.5 426.0C392.4 429.0 388.4 433.1 385.5 436.5C382.6 439.9 380.2 443.6 378.3 446.5C376.4 449.4 375.5 450.8 374.1 454.0C372.7 457.2 370.9 461.8 369.8 466.0C368.7 470.2 367.9 475.8 367.5 479.5C367.1 483.2 367.1 484.3 367.5 488.0C367.9 491.7 368.5 496.8 369.8 501.5C371.1 506.2 373.3 512.2 375.1 516.5C376.9 520.8 378.5 523.3 380.8 527.0C383.1 530.7 386.1 534.9 389.0 538.5C391.9 542.1 396.8 546.6 398.1 548.4C399.4 550.2 400.3 548.5 397.0 549.1C393.7 549.7 382.4 551.6 378.5 552.0C374.6 552.4 378.2 557.0 373.6 551.7C369.0 546.5 358.1 531.3 350.8 520.5C343.5 509.7 335.1 496.3 329.6 487.0C324.1 477.7 321.2 471.6 318.0 464.5C314.8 457.4 312.2 450.2 310.3 444.5C308.3 438.8 307.3 434.3 306.3 430.0C305.2 425.7 304.6 422.8 304.0 418.5C303.4 414.2 302.7 409.2 302.5 404.0C302.3 398.8 302.5 392.3 303.0 387.5C303.5 382.7 304.3 378.8 305.3 375.0C306.3 371.2 307.9 367.2 309.0 364.5C310.1 361.8 310.4 361.2 311.8 359.0ZM688.0 320.5C689.9 322.7 692.1 325.2 694.3 328.5C696.5 331.8 698.8 335.4 700.9 340.5C703.1 345.6 705.8 354.2 707.2 359.0C708.6 363.8 708.8 365.1 709.5 369.0C710.2 372.9 711.1 378.9 711.5 382.5C711.9 386.1 712.0 385.3 712.0 390.5C712.0 395.7 712.3 404.9 711.5 413.5C710.7 422.1 708.6 434.1 707.1 442.0C705.6 449.9 703.8 455.8 702.3 461.0C700.8 466.2 700.0 468.7 698.3 473.5C696.6 478.3 694.2 484.8 691.9 490.0C689.7 495.2 687.5 499.8 684.8 505.0C682.1 510.2 678.4 516.8 675.9 521.0C673.4 525.2 673.8 525.0 669.7 530.5C665.6 536.0 657.0 547.5 651.5 554.0C646.0 560.5 642.8 563.8 636.5 569.5C630.2 575.2 622.2 582.2 614.0 588.2C605.8 594.2 595.8 600.5 587.0 605.5C578.2 610.5 570.8 614.4 561.5 618.4C552.2 622.4 540.8 626.7 531.5 629.7C522.2 632.8 513.9 634.8 506.0 636.7C498.1 638.6 490.1 640.0 484.0 641.0C477.9 642.0 476.8 642.3 469.5 643.0C462.2 643.7 450.5 644.8 440.5 645.0C430.5 645.2 419.6 644.8 409.5 644.0C399.4 643.2 389.3 641.7 380.0 640.0C370.7 638.3 362.8 636.6 353.5 633.8C344.2 631.0 332.8 627.0 324.0 623.4C315.2 619.8 309.2 616.9 301.0 612.4C292.8 607.9 282.2 601.1 275.0 596.2C267.8 591.3 261.1 585.7 258.0 583.2C254.9 580.7 256.7 581.8 256.6 581.4C256.5 581.0 252.9 580.2 257.5 581.0C262.1 581.8 276.4 585.2 284.0 586.5C291.6 587.8 295.8 588.2 303.0 588.5C310.2 588.8 321.5 588.7 327.5 588.5C333.5 588.3 333.5 588.2 339.0 587.5C344.5 586.8 353.1 585.6 360.5 584.1C367.9 582.5 376.0 580.6 383.5 578.2C391.0 575.8 399.4 572.4 405.5 569.9C411.6 567.4 414.4 563.2 420.0 563.2C425.6 563.2 432.5 567.9 439.0 569.6C445.5 571.3 452.9 572.7 459.0 573.5C465.1 574.3 469.2 574.7 475.5 574.5C481.8 574.3 490.3 573.5 497.0 572.5C503.7 571.5 509.0 570.2 515.5 568.2C522.0 566.2 529.5 563.4 536.0 560.5C542.5 557.6 548.1 554.6 554.5 550.9C560.9 547.2 568.6 542.3 574.5 538.2C580.4 534.1 585.5 530.1 590.0 526.5C594.5 522.9 598.0 519.8 601.5 516.5C605.0 513.2 607.5 510.8 611.0 507.0C614.5 503.2 619.0 497.9 622.2 493.5C625.4 489.1 628.0 484.9 630.4 480.5C632.8 476.1 635.2 470.8 636.8 467.0C638.4 463.2 638.8 462.1 639.8 458.0C640.8 453.9 642.0 446.5 642.5 442.5C643.0 438.5 643.3 438.5 643.0 434.0C642.7 429.5 641.6 420.5 640.6 415.5C639.6 410.5 638.8 408.2 637.2 404.0C635.7 399.8 633.4 394.6 631.3 390.5C629.2 386.4 627.7 383.7 624.8 379.5C621.9 375.3 616.8 368.9 614.0 365.5C611.2 362.1 611.6 362.3 608.0 359.0C604.4 355.7 597.2 349.5 592.5 345.8C587.8 342.1 584.3 339.8 579.5 336.8C574.7 333.8 570.5 331.1 563.5 327.6C556.5 324.1 544.3 318.5 537.5 315.6C530.7 312.7 527.8 311.9 522.5 310.2C517.2 308.5 511.4 306.7 505.5 305.2C499.6 303.7 493.2 302.2 487.0 301.0C480.8 299.8 474.2 298.8 468.0 298.0C461.8 297.2 455.9 296.8 450.0 296.5C444.1 296.2 438.3 295.9 432.5 296.0C426.7 296.1 420.6 296.5 415.0 297.0C409.4 297.5 405.0 298.0 399.0 299.0C393.0 300.0 385.0 301.8 379.0 303.3C373.0 304.8 367.8 306.6 363.0 308.2C358.2 309.8 355.0 311.1 350.5 313.0C346.0 314.9 341.4 316.8 336.0 319.7C330.6 322.6 323.3 326.8 318.0 330.3C312.7 333.8 308.4 336.9 304.0 340.4C299.6 343.9 295.0 347.7 291.5 351.0C288.0 354.3 285.9 356.7 283.0 360.0C280.1 363.3 276.9 367.2 274.3 371.0C271.6 374.8 269.5 377.8 267.1 382.5C264.7 387.2 261.4 395.0 259.7 399.5C258.0 404.0 257.8 405.6 256.9 409.5C256.0 413.4 255.0 419.5 254.5 423.0C254.0 426.5 254.0 426.2 254.0 430.5C254.0 434.8 254.0 443.5 254.5 449.0C255.0 454.5 255.8 458.6 256.8 463.5C257.8 468.4 258.5 471.9 260.7 478.5C262.9 485.1 266.7 495.3 270.1 503.0C273.5 510.7 277.7 518.3 281.1 524.5C284.5 530.7 289.1 537.2 290.7 540.0C292.3 542.8 292.5 541.9 290.5 541.5C288.5 541.1 283.7 539.5 279.0 537.8C274.3 536.0 267.2 533.1 262.5 531.0C257.8 528.9 255.6 527.9 251.0 525.4C246.4 522.9 241.8 520.8 235.0 516.2C228.2 511.6 216.4 503.0 210.0 498.0C203.6 493.0 200.3 489.7 196.5 486.0C192.7 482.3 190.4 479.8 187.0 476.0C183.6 472.2 179.4 467.0 176.4 463.0C173.4 459.0 171.9 457.2 168.8 452.0C165.7 446.8 160.9 438.7 157.6 431.5C154.3 424.3 151.5 417.0 149.2 409.0C146.9 401.0 145.0 389.3 144.0 383.5C143.0 377.7 143.2 378.8 143.0 374.0C142.8 369.2 142.8 359.9 143.0 355.0C143.2 350.1 143.1 349.3 144.0 344.5C144.9 339.7 146.9 330.5 148.2 326.0C149.5 321.5 150.5 319.8 151.7 317.5C152.9 315.2 153.9 313.6 155.5 312.3C157.1 311.0 158.9 310.4 161.0 309.8C163.1 309.2 165.9 308.7 168.0 308.5C170.1 308.3 168.2 307.9 173.5 308.5C178.8 309.1 192.4 311.5 199.5 312.0C206.6 312.5 210.6 312.2 216.0 311.5C221.4 310.8 226.8 309.5 232.0 307.7C237.2 305.9 243.2 303.1 247.5 300.9C251.8 298.7 254.4 296.9 257.5 294.7C260.6 292.6 263.4 290.2 266.0 288.0C268.6 285.8 270.5 284.2 273.0 281.5C275.5 278.8 278.2 276.0 281.1 272.0C284.0 268.0 288.2 261.2 290.4 257.5C292.5 253.8 291.9 255.2 294.0 250.0C296.1 244.8 301.2 230.7 303.0 226.5C304.8 222.3 303.3 224.7 305.0 224.8C306.7 224.9 309.9 226.1 313.0 227.3C316.1 228.5 317.2 228.6 323.5 232.2C329.8 235.8 343.6 244.8 351.0 248.9C358.4 253.0 363.2 254.9 368.0 256.7C372.8 258.5 375.0 259.0 379.5 259.5C384.0 260.0 390.2 260.4 395.0 260.0C399.8 259.6 403.8 258.8 408.5 257.3C413.2 255.8 418.9 253.2 423.5 250.9C428.1 248.5 429.2 248.1 436.0 243.2C442.8 238.4 458.2 226.3 464.5 221.8C470.8 217.3 470.8 217.6 474.0 216.1C477.2 214.6 480.6 213.4 484.0 213.0C487.4 212.6 491.7 213.2 494.5 213.7C497.3 214.2 498.8 215.0 501.0 216.1C503.2 217.2 504.9 217.8 508.0 220.3C511.1 222.8 517.0 228.5 519.5 231.0C522.0 233.5 521.0 232.4 523.1 235.5C525.2 238.6 528.2 242.5 531.9 249.5C535.6 256.5 541.7 270.6 545.1 277.5C548.5 284.4 549.9 287.1 552.3 291.0C554.7 294.9 557.5 298.6 559.5 301.0C561.5 303.4 562.2 304.0 564.0 305.5C565.8 307.0 567.8 308.6 570.0 309.9C572.2 311.2 574.8 312.4 577.0 313.3C579.2 314.2 580.9 314.7 583.5 315.2C586.1 315.7 589.9 316.3 592.5 316.5C595.1 316.7 595.2 316.9 599.0 316.5C602.8 316.1 607.2 315.9 615.0 314.2C622.8 312.5 639.7 308.0 646.0 306.5C652.3 305.0 650.6 305.7 653.0 305.5C655.4 305.3 658.2 305.3 660.5 305.5C662.8 305.7 664.6 306.0 667.0 306.8C669.4 307.5 672.3 308.5 675.0 310.0C677.7 311.5 680.8 313.8 683.0 315.5C685.2 317.2 686.1 318.3 688.0 320.5Z"/></svg></span>On Tambran</h3>
+              <p>I host it and handle everything. Text me a change and it's done, plus a monthly health check so nothing breaks quietly.</p>
+              <p class="way__cost"><small>from</small> $25/mo</p>
+              <a class="price__join" href="/tambran/">Join Tambran <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="way">
+              <h3 class="way__h">On your platform</h3>
+              <p>Framer, Shopify, WordPress or whatever you already use. I build it there, walk you through it and hand it over. You manage it from there.</p>
+              <p class="way__cost"><small>fixes after launch</small> $75 each</p>
+              <p class="way__fine">Per small fix, up to 30 minutes. Bigger changes get a flat quote first.</p>
+              <a class="link" href="#contact" data-route="website">Talk about your setup <span aria-hidden="true">→</span></a>
+            </div>
           </div>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <div class="divider"></div>
-
-    <!-- TRUST -->
-    <section class="section trust" id="trust">
-      <div class="wrap">
-        <p class="kicker">WHY TRUST A NEW STUDIO / 03</p>
-        <h2 class="display italic">The studio is new. The experience isn't.</h2>
-
-        <div class="prose">
-          <p>
-            By day I design and build web experiences for the Lou Fusz Automotive Network,
-            a family-owned group of 18 dealerships across Missouri, Illinois, and Indiana,
-            ranked among the Automotive News Top 150 Dealership Groups in the country. The
-            systems in the case studies below run across those dealership websites and
-            hundreds of vehicle and service pages.
-          </p>
-          <p class="muted">
-            jnuru.studio brings that same discipline to St. Louis small businesses, without
-            the agency layers or agency pricing.
-          </p>
-        </div>
-
-        <div class="trust-stats" aria-label="Experience at a glance">
-          <span class="trust-stat">18 dealership group</span>
-          <span class="trust-stat">Hundreds of pages shipped per year</span>
-          <span class="trust-stat">Systems built to survive 2024 → 2027</span>
-        </div>
+  <!-- ============ 5. SEO CONTENT ============ -->
+  <section class="section seo" id="studio" aria-labelledby="seo-title">
+    <div class="wrap seo__grid">
+      <div data-reveal>
+        <p class="label">( 04 ) The studio</p>
+        <h2 id="seo-title">Brand and web design in St. Louis, from one person who does both.</h2>
       </div>
-    </section>
-
-    <div class="divider"></div>
-
-    <!-- DESIGN & CODE / SELECTED WORK -->
-    <section class="section" id="work">
-      <div class="wrap">
-        <p class="kicker">WORK / 04</p>
-        <h2 class="display italic">The site has to keep working after I leave.</h2>
-
-        <div class="prose">
-          <p>
-            Most of what I build, the owner maintains. So the structure stays simple — clear
-            sections, obvious places to swap text and photos, nothing that breaks when you edit it.
-          </p>
-
-          <p>
-            When a project needs custom behavior, I write it. A filter, a booking flow, an
-            interaction that has to feel a specific way. But the code is there to make the thing
-            work, not to make it complicated.
-          </p>
-        </div>
-
-        <div class="work-head">
-          <div>
-            <h3 class="work-head__title">Selected Work</h3>
-            <p class="work-head__sub">A few recent builds, each made to grow with the business behind it.</p>
-            <p class="work-head__note muted">Studio client sites first, then internal builds from my work at Lou Fusz Automotive.</p>
-          </div>
-
-          <div class="work-head__right">
-            <span class="work-head__count">(05)</span>
-            <a class="work-head__link" href="#work">View work →</a>
-          </div>
-        </div>
-
-        <div class="work-surface">
-          <div class="projects">
-            <a class="project-card" href="case-studies/rubin-mcclain/" aria-label="View case study: Rubin McClain author website">
-              <div class="project-card__media">
-                <img
-                  src="/assets/case-studies/rubin/cover.jpg"
-                  alt="Rubin McClain author website homepage"
-                  loading="lazy"
-                />
-              </div>
-
-              <div class="project-card__body">
-                <p class="project-card__kicker">CLIENT • CASE STUDY</p>
-                <h3 class="project-card__title">An author site that sells books, talks, and editing</h3>
-                <p class="project-card__signal">Clear paths for 3 audiences • listed pricing • sorted inquiries</p>
-                <p class="project-card__meta">Personal brand • Author &amp; speaker</p>
-                <p class="project-card__cta">View details →</p>
-              </div>
-            </a>
-
-            <a class="project-card" href="case-studies/joyful-songhouse/" aria-label="View case study: Joyful Songhouse kids music website">
-              <div class="project-card__media">
-                <img
-                  src="/assets/case-studies/joyful/cover.jpg"
-                  alt="Joyful Songhouse kids music website homepage with Squiddo mascot"
-                  loading="lazy"
-                />
-              </div>
-
-              <div class="project-card__body">
-                <p class="project-card__kicker">CLIENT • CASE STUDY</p>
-                <h3 class="project-card__title">A kids music brand that still works for parents</h3>
-                <p class="project-card__signal">Custom link-in-bio • calm motion • big, tappable actions</p>
-                <p class="project-card__meta">Brand site • Kids music</p>
-                <p class="project-card__cta">View details →</p>
-              </div>
-            </a>
-
-            <a class="project-card project-card--featured" href="case-studies/vehicle-system.html" aria-label="View case study: Designing a scalable vehicle page system">
-              <div class="project-card__media">
-                <img
-                  src="https://res.cloudinary.com/drnccrw0a/image/upload/v1773157658/1920-hero_hxu77h.jpg"
-                  alt="Vehicle page system case study preview"
-                  loading="lazy"
-                />
-              </div>
-
-              <div class="project-card__body">
-                <p class="project-card__kicker">CASE STUDY</p>
-                <h3 class="project-card__title">Designing a scalable vehicle page system</h3>
-                <p class="project-card__signal">Reduced build time • increased consistency • shared patterns</p>
-                <p class="project-card__meta">Internal product • Automotive</p>
-                <p class="project-card__cta">View details →</p>
-              </div>
-            </a>
-
-            <a class="project-card" href="case-studies/service-center.html" aria-label="View case study: Service page template with SEO-first structure">
-              <div class="project-card__media project-card__media--mazda">
-                <img
-                  src="https://res.cloudinary.com/drnccrw0a/image/upload/v1773172378/IMG_7466_ej5bav.jpg"
-                  alt="Mazda dealership exterior for service page template case study"
-                  loading="lazy"
-                />
-                <span class="project-card__media-label">Mazda Service Template</span>
-              </div>
-
-              <div class="project-card__body">
-                <p class="project-card__kicker">CASE STUDY</p>
-                <h3 class="project-card__title">Service page template with SEO-first structure</h3>
-                <p class="project-card__signal">Repeatable layout • faster publishing • clearer IA</p>
-                <p class="project-card__meta">Web design • Dealership sites</p>
-                <p class="project-card__cta">View details →</p>
-              </div>
-            </a>
-
-            <a class="project-card project-card--minimal"
-               href="case-studies/rooftop-plus.html"
-               aria-label="View case study: Rooftop+ pipeline dashboard with live demo">
-
-              <div class="project-card__media project-card__media--editorial">
-                <div class="editorial-cover">
-                  <p class="editorial-cover__kicker">CASE STUDY · PLAYABLE</p>
-                  <h4 class="editorial-cover__title">Rooftop+: the app nobody asked for</h4>
-                  <p class="editorial-cover__meta">play the story • live demo inside</p>
-                </div>
-              </div>
-
-              <div class="project-card__body">
-                <p class="project-card__signal">
-                  Role-aware queues • urgency-tiered pipeline • wins made visible
-                </p>
-                <p class="project-card__meta">
-                  Internal product • Automotive
-                </p>
-                <p class="project-card__cta">View details →</p>
-              </div>
-            </a>
-          </div>
-        </div>
+      <div class="seo__body" data-reveal>
+        <p>jnuru.studio is an independent brand and web design studio in Overland, serving small businesses and founders across St. Louis and St. Louis County, including North County. You work with me directly, from the first logo sketch to the day your site goes live.</p>
+        <h3>Brand identity that holds up</h3>
+        <p>Logos, color, type, and brand guidelines built as one system, so your website, socials, packaging, and pitch decks all look like they came from the same place. Because they did.</p>
+        <h3>Websites built on what fits</h3>
+        <p>Most sites run on Tambran, my own hand-built setup, and stores go on Shopify. Fast, with SEO basics handled from day one, and looked after once it's live so you can focus on your business.</p>
+        <h3>Redesigns that keep your traffic</h3>
+        <p>If your current website is outdated, hard to update, or quietly costing you customers, I keep what works, restructure what doesn't, and protect your existing search traffic through the switch. <a class="link" href="/services/website-redesign/">More on redesigns</a></p>
+        <h3>The studio is new. The experience isn't.</h3>
+        <p>By day I design and build web experiences for the Lou Fusz Automotive Network, a family-owned group of dealerships across Missouri, Illinois, and Indiana. jnuru.studio brings that same discipline to St. Louis small businesses, without the agency layers or agency pricing.</p>
+        <h3>Local when it helps</h3>
+        <p>St. Louis projects get on-site photography and in-person working sessions. The process runs just as well remotely.</p>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <div class="divider"></div>
-
-    <!-- PHILOSOPHY -->
-    <section class="section" id="philosophy">
-      <div class="wrap two-col">
-        <div>
-          <p class="kicker">PHILOSOPHY / 05</p>
-
-          <h2 class="display italic">
-            The site should sound like you, not like a template.
-          </h2>
-
-          <div class="prose">
-            <p>
-              Before layouts or colors, I want the story. What you do, who you do it for, and
-              why someone should pick you over the shop across town. Most websites skip that
-              part. It's the part that actually sells.
-            </p>
-            <p>
-              Work that looks impressive but says nothing doesn't interest me. If a visitor
-              can't tell what you do and why you're good at it, the design isn't done.
-            </p>
+  <!-- ============ 6. FAQ (copy reused verbatim from the live site) ============ -->
+  <section class="section faq" id="faq" aria-labelledby="faq-title">
+    <div class="wrap faq__grid">
+      <div class="faq__head" data-reveal>
+        <p class="label">( 05 ) Questions</p>
+        <h2 id="faq-title">Straight answers before you ever email me.</h2>
+        <a class="link" href="mailto:hello@jnuru.studio">Still curious? Email me</a>
+      </div>
+      <div class="faq__list">
+          <div class="faq__item" data-reveal>
+            <h3 class="faq__q">
+              <button type="button" class="faq__btn" aria-expanded="false" aria-controls="faq-a1" id="faq-q1">
+                <span>How much does a website cost?</span><span class="faq__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq__a" id="faq-a1" role="region" aria-labelledby="faq-q1">
+              <div><p>Launch sites (4 to 5 pages) are $2,500, growth sites (6 to 8 pages) are $3,500, and Shopify stores and full redesigns start at $5,000. Bigger custom builds are quoted from $8,000. Every project starts with a written plan and a fixed price, with 50% to start, so the number you approve is the number you pay.</p></div>
+            </div>
           </div>
-        </div>
-
-        <aside class="callout">
-          <p class="kicker">NOTES</p>
-          <p class="callout__title italic">The code serves the site. Never the other way around.</p>
-          <p class="callout__body">
-            Sturdy websites that grow without losing their personality.
-          </p>
-        </aside>
+          <div class="faq__item" data-reveal>
+            <h3 class="faq__q">
+              <button type="button" class="faq__btn" aria-expanded="false" aria-controls="faq-a2" id="faq-q2">
+                <span>How long does a website redesign take?</span><span class="faq__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq__a" id="faq-a2" role="region" aria-labelledby="faq-q2">
+              <div><p>Most redesigns take 3 to 6 weeks from blueprint to launch. The blueprint session happens in week one, and you see real designed pages before anything is built.</p></div>
+            </div>
+          </div>
+          <div class="faq__item" data-reveal>
+            <h3 class="faq__q">
+              <button type="button" class="faq__btn" aria-expanded="false" aria-controls="faq-a3" id="faq-q3">
+                <span>Do I need a redesign or a brand new site?</span><span class="faq__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq__a" id="faq-a3" role="region" aria-labelledby="faq-q3">
+              <div><p>If your current site has traffic, customers, or search rankings worth keeping, a redesign protects those while fixing structure, speed, and clarity. If the site is very small or the business has changed direction entirely, starting fresh is often cheaper. The blueprint session settles this in about an hour.</p></div>
+            </div>
+          </div>
+          <div class="faq__item" data-reveal>
+            <h3 class="faq__q">
+              <button type="button" class="faq__btn" aria-expanded="false" aria-controls="faq-a4" id="faq-q4">
+                <span>Who updates the website after launch?</span><span class="faq__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq__a" id="faq-a4" role="region" aria-labelledby="faq-q4">
+              <div><p>I do. On Tambran you text me the change and I take care of it, so you never have to log in, learn a dashboard or worry about the website. You run your business, I handle the site.</p></div>
+            </div>
+          </div>
+          <div class="faq__item" data-reveal>
+            <h3 class="faq__q">
+              <button type="button" class="faq__btn" aria-expanded="false" aria-controls="faq-a5" id="faq-q5">
+                <span>What platforms do you build on?</span><span class="faq__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq__a" id="faq-a5" role="region" aria-labelledby="faq-q5">
+              <div><p>Most sites go on Tambran, my own setup: hand-built, fast, and hosted and looked after by me. If you'd rather be on Framer, Shopify, WordPress or something else, I'll build it there and hand it over, with flat-rate fixes after launch.</p></div>
+            </div>
+          </div>
+          <div class="faq__item" data-reveal>
+            <h3 class="faq__q">
+              <button type="button" class="faq__btn" aria-expanded="false" aria-controls="faq-a6" id="faq-q6">
+                <span>Do you only work with St. Louis businesses?</span><span class="faq__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq__a" id="faq-a6" role="region" aria-labelledby="faq-q6">
+              <div><p>I'm based in Overland and work with businesses across St. Louis and St. Louis County, including North County. Local projects get on-site photography and in-person working sessions. The process also runs fine remotely, and I take select projects from anywhere.</p></div>
+            </div>
+          </div>
+          <div class="faq__item" data-reveal>
+            <h3 class="faq__q">
+              <button type="button" class="faq__btn" aria-expanded="false" aria-controls="faq-a7" id="faq-q7">
+                <span>Do you host websites and handle updates after launch?</span><span class="faq__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq__a" id="faq-a7" role="region" aria-labelledby="faq-q7">
+              <div><p>Yes, through Tambran. Plans are $25, $65 or $100 a month, with custom plans for bigger needs, and cover hosting, SSL, backups, a monthly health check and text-me fixes. Cancel anytime. If you ever want to move your site somewhere else, I hand over the full code.</p></div>
+            </div>
+          </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <div class="divider"></div>
-
-    <!-- FAQ -->
-    <section class="section faq" id="faq">
-      <div class="wrap">
-        <p class="kicker">QUESTIONS / 06</p>
-        <h2 class="display italic">Straight answers before you ever email me.</h2>
-
-        <div class="faq-list">
-          <details class="faq-item">
-            <summary class="faq-item__q">How much does a website cost?</summary>
-            <p class="faq-item__a">
-              Most jnuru.studio projects land between $2,500 and $8,000. Focused launch sites
-              start at $2,500, full redesigns and Shopify builds typically run $4,000 to $8,000,
-              and larger scopes are quoted from $8,000 up. Every project starts with a written
-              plan and a fixed price before any design begins, so the number you approve is the
-              number you pay.
-            </p>
-          </details>
-
-          <details class="faq-item">
-            <summary class="faq-item__q">How long does a website redesign take?</summary>
-            <p class="faq-item__a">
-              Most redesigns take 3 to 6 weeks from blueprint to launch. The blueprint session
-              happens in week one, you see real designed pages before anything is built, and you
-              get a walkthrough at handoff so you can update the site yourself.
-            </p>
-          </details>
-
-          <details class="faq-item">
-            <summary class="faq-item__q">Do I need a redesign or a brand new site?</summary>
-            <p class="faq-item__a">
-              If your current site has traffic, customers, or search rankings worth keeping, a
-              redesign protects those while fixing structure, speed, and clarity. If the site is
-              very small or the business has changed direction entirely, starting fresh is often
-              cheaper. The blueprint session settles this in about an hour.
-            </p>
-          </details>
-
-          <details class="faq-item">
-            <summary class="faq-item__q">Can I update the website myself after launch?</summary>
-            <p class="faq-item__a">
-              Yes. Every build is handed off with a walkthrough so you can edit text, swap images,
-              and publish on your own. You own the domain, the site, and everything in it. If
-              you'd rather not deal with it, a <a href="care/">monthly care plan</a> from $25
-              covers hosting and edits, and I make the changes for you.
-            </p>
-          </details>
-
-          <details class="faq-item">
-            <summary class="faq-item__q">What platforms do you build on?</summary>
-            <p class="faq-item__a">
-              Whichever fits the business: Framer for most service businesses, Shopify for
-              stores, and hand-coded HTML, CSS, and JavaScript when the project needs custom
-              behavior. You are never locked into a platform because it is the only one I sell.
-            </p>
-          </details>
-
-          <details class="faq-item">
-            <summary class="faq-item__q">Do you only work with St. Louis businesses?</summary>
-            <p class="faq-item__a">
-              I'm based in Overland and work with businesses across St. Louis and St. Louis County,
-              including North County. Local projects get on-site photography and in-person working
-              sessions. The process also runs fine remotely, and I take select projects from
-              anywhere.
-            </p>
-          </details>
-
-          <details class="faq-item">
-            <summary class="faq-item__q">Do you host websites and handle updates after launch?</summary>
-            <p class="faq-item__a">
-              Yes. <a href="care/">Care plans</a> start at $25 a month and cover hosting, SSL,
-              backups, monitoring, and a set amount of edit time. Text or email the change and it
-              gets done. Cancel anytime and you keep your full site code.
-            </p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <div class="divider"></div>
-
-    <!-- CONTACT -->
-    <section class="section" id="contact">
-      <div class="wrap">
-        <p class="kicker">CONTACT / 07</p>
-        <h2 class="display">
-          Tell me what you’re building. I’ll help choose the simplest path that still gives it room to grow.
-        </h2>
-
-        <div class="contact">
+  <!-- ============ 7. CONTACT ============ -->
+  <section class="contact" id="contact" aria-labelledby="contact-title" data-nav-dark>
+    <div class="wrap">
+      <p class="label label--light" data-reveal>( 06 ) Let's make something</p>
+      <h2 class="contact__title" id="contact-title" data-reveal>What do you <em>need?</em></h2>
+      <div class="contact__grid">
           <div class="inquiry">
             <div class="inquiry-progress" role="progressbar" aria-label="Form progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
               <span id="iq-bar"></span>
@@ -697,7 +541,7 @@
               <section class="inquiry-step active" data-step="intro">
                 <div class="inquiry-eyebrow">jnuru.studio</div>
                 <h2>Let's see if we're a fit.</h2>
-                <p class="inquiry-helper">Five quick questions — about 60 seconds. Then you'll book a call right here.</p>
+                <p class="inquiry-helper">Five quick questions, about 60 seconds. Then you can book a call right here.</p>
                 <button type="button" class="inquiry-cta" data-next>Start →</button>
               </section>
 
@@ -712,26 +556,32 @@
                   <button type="button" class="inquiry-opt" data-value="Shopify store">
                     <span class="inquiry-key">2</span><span class="inquiry-opt-text"><b>Shopify store</b><small>Products, orders, checkout</small></span>
                   </button>
+                  <button type="button" class="inquiry-opt" data-value="Brand identity">
+                    <span class="inquiry-key">3</span><span class="inquiry-opt-text"><b>Brand identity</b><small>Logo suite, color, type, guidelines</small></span>
+                  </button>
+                  <button type="button" class="inquiry-opt" data-value="Brand + website">
+                    <span class="inquiry-key">4</span><span class="inquiry-opt-text"><b>Brand + website</b><small>Everything, designed together</small></span>
+                  </button>
                   <button type="button" class="inquiry-opt" data-value="Something else">
-                    <span class="inquiry-key">3</span><span class="inquiry-opt-text"><b>Something else</b><small>Tell me more on the call</small></span>
+                    <span class="inquiry-key">5</span><span class="inquiry-opt-text"><b>Something else</b><small>Tell me more on the call</small></span>
                   </button>
                 </div>
-                <p class="inquiry-hint">Press <kbd>1</kbd>–<kbd>3</kbd> to choose</p>
+                <p class="inquiry-hint">Press <kbd>1</kbd> to <kbd>5</kbd> to choose</p>
               </section>
 
               <!-- ============ 2 · BUDGET ============ -->
               <section class="inquiry-step" data-step="q" data-field="budget" data-required>
                 <h2>What's your budget for this?</h2>
-                <p class="inquiry-helper">Ballpark is fine. Projects start at $2,500 — this just helps me shape a realistic scope before we talk.</p>
+                <p class="inquiry-helper">Ballpark is fine. Projects start at $2,500. This just helps me shape a realistic scope before we talk.</p>
                 <div class="inquiry-options" role="radiogroup" aria-label="Budget">
                   <button type="button" class="inquiry-opt" data-value="Under $2,500" data-low>
                     <span class="inquiry-key">1</span><span class="inquiry-opt-text"><b>Under $2,500</b></span>
                   </button>
-                  <button type="button" class="inquiry-opt" data-value="$2,500 – $5,000">
-                    <span class="inquiry-key">2</span><span class="inquiry-opt-text"><b>$2,500 – $5,000</b><small>Launch sites and most redesigns</small></span>
+                  <button type="button" class="inquiry-opt" data-value="$2,500 to $5,000">
+                    <span class="inquiry-key">2</span><span class="inquiry-opt-text"><b>$2,500 to $5,000</b><small>Launch and growth sites</small></span>
                   </button>
-                  <button type="button" class="inquiry-opt" data-value="$5,000 – $8,000">
-                    <span class="inquiry-key">3</span><span class="inquiry-opt-text"><b>$5,000 – $8,000</b><small>Full redesigns and Shopify builds</small></span>
+                  <button type="button" class="inquiry-opt" data-value="$5,000 to $8,000">
+                    <span class="inquiry-key">3</span><span class="inquiry-opt-text"><b>$5,000 to $8,000</b><small>Stores, redesigns, brand + website</small></span>
                   </button>
                   <button type="button" class="inquiry-opt" data-value="$8,000+">
                     <span class="inquiry-key">4</span><span class="inquiry-opt-text"><b>$8,000+</b><small>Larger scope, quoted individually</small></span>
@@ -740,7 +590,7 @@
                     <span class="inquiry-key">5</span><span class="inquiry-opt-text"><b>Not sure yet</b><small>I'll walk you through options</small></span>
                   </button>
                 </div>
-                <p class="inquiry-hint">Press <kbd>1</kbd>–<kbd>5</kbd> to choose</p>
+                <p class="inquiry-hint">Press <kbd>1</kbd> to <kbd>5</kbd> to choose</p>
               </section>
 
               <!-- ============ 3 · TIMELINE ============ -->
@@ -753,14 +603,14 @@
                   <button type="button" class="inquiry-opt" data-value="Within a month">
                     <span class="inquiry-key">2</span><span class="inquiry-opt-text"><b>Within a month</b></span>
                   </button>
-                  <button type="button" class="inquiry-opt" data-value="2–3 months out">
-                    <span class="inquiry-key">3</span><span class="inquiry-opt-text"><b>2–3 months out</b></span>
+                  <button type="button" class="inquiry-opt" data-value="2 to 3 months out">
+                    <span class="inquiry-key">3</span><span class="inquiry-opt-text"><b>2 to 3 months out</b></span>
                   </button>
                   <button type="button" class="inquiry-opt" data-value="Just exploring">
                     <span class="inquiry-key">4</span><span class="inquiry-opt-text"><b>Just exploring</b><small>No firm date</small></span>
                   </button>
                 </div>
-                <p class="inquiry-hint">Press <kbd>1</kbd>–<kbd>4</kbd> to choose</p>
+                <p class="inquiry-hint">Press <kbd>1</kbd> to <kbd>4</kbd> to choose</p>
               </section>
 
               <!-- ============ 4 · BRAND ============ -->
@@ -782,7 +632,7 @@
 
               <!-- ============ 5 · CONTACT ============ -->
               <section class="inquiry-step" data-step="input">
-                <h2>Last thing — where can I reach you?</h2>
+                <h2>Last thing: where can I reach you?</h2>
                 <div class="inquiry-fields">
                   <div>
                     <label for="iq-name">Your name</label>
@@ -796,7 +646,7 @@
                   </div>
                   <div>
                     <label for="iq-notes">Anything else I should know? <i>(optional)</i></label>
-                    <textarea id="iq-notes" name="notes" rows="3" placeholder="Links, references, context — whatever's on your mind."></textarea>
+                    <textarea id="iq-notes" name="notes" rows="3" placeholder="Links, references, context, whatever's on your mind."></textarea>
                   </div>
                 </div>
                 <button type="submit" class="inquiry-cta" id="iq-submit">Send inquiry →</button>
@@ -818,7 +668,7 @@
                   <div class="inquiry-cal-embed" id="iq-cal-embed"></div>
                 </div>
 
-                <p class="inquiry-fallback">Rather not book yet? No problem — I'll email you within one business day.</p>
+                <p class="inquiry-fallback">Rather not book yet? No problem. I'll email you within one business day.</p>
               </section>
 
               <!-- ============ SOFT DECLINE ============ -->
@@ -826,23 +676,32 @@
                 <div class="inquiry-eyebrow">Thanks for being upfront</div>
                 <h2>We're probably not a fit right now.</h2>
                 <div class="inquiry-soft">
-                  <p>My project minimum is $2,500, so I'd rather tell you now than take up your time. If the budget changes, come back anytime — I'd be glad to talk then.</p>
+                  <p>My project minimum is $2,500, so I'd rather tell you now than take up your time. If the budget changes, come back anytime. I'd be glad to talk then.</p>
                   <p>In the meantime, the blog has a few things worth reading if you're figuring out what you actually need.</p>
                 </div>
                 <div class="inquiry-decline-actions">
-                  <button type="button" class="inquiry-cta" onclick="location.href='/#work'">See my work →</button>
+                  <button type="button" class="inquiry-cta" onclick="location.href='#work'">See my work →</button>
                   <a class="inquiry-cta-secondary" href="/blog/">Read the blog →</a>
                 </div>
               </section>
 
             </form>
           </div>
-
-          <p class="muted">I reply within one business day. Email works too: <a class="contact__mail" href="mailto:hello@jnuru.studio">hello@jnuru.studio</a></p>
-          <p class="muted">Based in St. Louis • Available for select freelance projects</p>
-        </div>
-
-        <script>
+        <aside class="contact__side">
+          <a class="contact__care" href="/tambran/">
+            <span class="label label--light">Already have a site?</span>
+            <span class="contact__care-t">Just need it looked after? <em>Join Tambran</em> <span aria-hidden="true">→</span></span>
+          </a>
+          <div class="contact__mail">
+            <span class="label label--light">Or just say hey</span>
+            <a href="mailto:hello@jnuru.studio" class="contact__email">hello@jnuru.studio</a>
+            <button class="copy" type="button" data-copy="hello@jnuru.studio">Copy</button>
+          </div>
+          <p class="contact__fine">I reply within one business day. Based in Overland, St. Louis.</p>
+        </aside>
+      </div>
+    </div>
+<script>
         (function(){
           // Records where this visitor came from so it arrives with the inquiry email.
           var KEY = 'jnuru_came_from';
@@ -931,7 +790,7 @@
               calLink: CONFIG.calLink,
               layout: "month_view"
             });
-            Cal("ui", { theme: "auto", styles: { branding: { brandColor: "#3F4F45" } } });
+            Cal("ui", { theme: "auto", styles: { branding: { brandColor: "#56603A" } } });
           }
 
           /* -----------------------------------------------------------
@@ -1071,6 +930,9 @@
           document.addEventListener('keydown', function(e){
             var step = steps[i];
             if(!step || isTerminal(i)) return;
+            var fr = form.getBoundingClientRect();
+            if (fr.bottom < 0 || fr.top > window.innerHeight) return;
+            if (!form.contains(e.target) && e.target.closest && e.target.closest('a,button,input,textarea,select,[contenteditable]')) return;
 
             if(step.dataset.step === 'q' && /^[1-9]$/.test(e.key)){
               var opts = step.querySelectorAll('.inquiry-opt');
@@ -1119,7 +981,7 @@
               console.error('Inquiry form submit failed:', err);
               submit.disabled = false;
               submit.textContent = 'Send inquiry →';
-              if (failSlot) failSlot.textContent = 'Something went wrong sending that — mind trying again, or emailing hello@jnuru.studio directly?';
+              if (failSlot) failSlot.textContent = 'That didn\'t send. Try again, or email hello@jnuru.studio directly.';
             });
           });
 
@@ -1136,52 +998,21 @@
           show(0);
         })();
         </script>
-      </div>
-    </section>
+  </section>
+</main>
 
-    <footer class="footer">
-      <div class="wrap footer__inner">
-        <p class="muted">© <span id="year"></span> jnuru.studio</p>
-        <p class="muted">Independent web systems studio • Overland, St. Louis</p>
-      </div>
-    </footer>
-  </main>
+<footer class="footer" data-nav-dark>
+  <div class="wrap footer__inner">
+    <a class="nav__brand" href="#top">jnuru<span>.studio</span></a>
+    <span class="label">Overland, St. Louis, MO</span>
+    <nav class="footer__links" aria-label="Footer">
+      <a href="#work">Work</a><a href="#packages">Packages</a><a href="/tambran/">Tambran</a><a href="#faq">FAQ</a><a href="mailto:hello@jnuru.studio">Email</a><a href="https://www.instagram.com/jnuru.studio/">@jnuru.studio</a>
+    </nav>
+    <span class="label">© <span id="year">2026</span> Jnuru Studio</span>
+  </div>
+</footer>
 
-  <script src="script.js" defer></script>
-  <script>
-    (function () {
-      var el = document.querySelector("[data-loader]");
-      if (!el || document.documentElement.classList.contains("no-loader")) return;
-      var bar = document.querySelector("[data-loader-bar]");
-      var count = document.querySelector("[data-loader-count]");
-      var ghost = document.querySelector("[data-loader-ghost]");
-      var start = performance.now();
-      var DURATION = 1100;
-      var loaded = false;
-      window.addEventListener("load", function () { loaded = true; });
-      function tick(now) {
-        var t = Math.min((now - start) / DURATION, 1);
-        // ease-out, but never finish before 55% unless page assets are ready
-        var pct = Math.round(100 * (1 - Math.pow(1 - t, 3)));
-        if (!loaded && pct > 92) pct = 92;
-        count.textContent = pct;
-        bar.style.width = pct + "%";
-        ghost.textContent = pct;
-        if (pct >= 100) { finish(); return; }
-        requestAnimationFrame(tick);
-      }
-      function finish() {
-        try { sessionStorage.setItem("jnuru_seen", "1"); } catch (e) {}
-        el.classList.add("loader--done");
-        document.documentElement.classList.remove("loader-lock");
-        var last = el.querySelector(".loader__panels span:last-child");
-        last.addEventListener("transitionend", function () { el.remove(); });
-        setTimeout(function () { if (el.parentNode) el.remove(); }, 1600);
-      }
-      requestAnimationFrame(tick);
-      // hard cap: never hold the page longer than 2.5s no matter what
-      setTimeout(function () { if (el.parentNode && !el.classList.contains("loader--done")) finish(); }, 2500);
-    })();
-  </script>
+
+<script src="/home.js" defer></script>
 </body>
 </html>
