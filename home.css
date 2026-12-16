@@ -708,3 +708,4 @@ html .nav.is-dark:not(.is-solid) .nav__bar{background:transparent;border-color:t
 .contact__care em{color:#C9D19E}
 .contact__care:hover .contact__care-t{color:#C9D19E}
 .contact__fine{margin:0;color:rgba(244,240,230,.55);font-size:var(--small)}
+.think__sub{margin:0;color:var(--muted);font-size:1.05rem;max-width:40ch}
