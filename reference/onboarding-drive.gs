@@ -111,6 +111,7 @@ function welcome_(d) {
 
 // ---- email look: cream page, serif text, wordmark on top, Tambran mark by the sign-off ----
 const MARK_URL = 'https://jnuru.studio/assets/email/tambran-mark.png';
+let markUrl_ = MARK_URL;
 function escH_(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
 function shell_(inner) {
   return '<!DOCTYPE html><html><body style="margin:0;padding:0;background:#F4F0E6">' +
@@ -127,8 +128,17 @@ function button_(href, label) {
 }
 function signoff_() {
   return '<table role="presentation" cellpadding="0" cellspacing="0"><tr>' +
-    '<td style="padding-right:14px;vertical-align:middle"><img src="' + MARK_URL + '" width="40" height="35" alt="" style="display:block;border:0"></td>' +
+    '<td style="padding-right:14px;vertical-align:middle"><img src="' + markUrl_ + '" width="40" height="35" alt="" style="display:block;border:0"></td>' +
     '<td style="vertical-align:middle;font-size:16px;line-height:1.4">Talk soon,<br>Jnuru</td></tr></table>';
+}
+
+// Run this from the editor to see the welcome email in your own inbox. Sends nothing to clients.
+function previewWelcomeEmail() {
+  markUrl_ = 'https://deploy-preview-9--jnuru-studio.netlify.app/assets/email/tambran-mark.png';
+  const key = PropertiesService.getScriptProperties().getProperty('WELCOME_KEY');
+  Logger.log(JSON.stringify(welcome_({ key: key, invoice: 'preview_' + Date.now(), to: Session.getEffectiveUser().getEmail(),
+    first: 'Marcus', business: 'Hill Barbers (TEST)', link: 'https://jnuru.studio/onboarding/?b=Hill+Barbers+(TEST)&n=Marcus&s=website',
+    assetsDue: 'Wednesday, Dec 23', wordsDue: 'Saturday, Dec 26' })));
 }
 
 function doGet() { return out_({ ok: true, ping: true }); }
