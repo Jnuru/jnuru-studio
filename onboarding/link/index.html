@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Make an onboarding link | Jnuru Studio</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;1,8..60,400&amp;family=Work+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@400&amp;display=swap" />
+  <link rel="stylesheet" href="/onboarding/onboarding.css" />
+  <style>
+    .lk{max-width:640px;margin:0 auto;padding:clamp(40px,8vh,80px) var(--pad) 80px}
+    .lk .ob-fields{margin-top:30px}
+    .lk select.ob-in{appearance:none;cursor:pointer}
+    .lk select.ob-in option{color:#1E1710}
+    .lk-out{margin-top:40px;padding:22px;border:1px solid var(--line);border-radius:14px;display:grid;gap:14px}
+    .lk-out code{font-family:var(--mono);font-size:.8rem;color:var(--acc);overflow-wrap:anywhere}
+    .lk-row{display:flex;flex-wrap:wrap;gap:10px}
+    .lk-btn{background:transparent;color:var(--fg);border:1px solid var(--line);border-radius:999px;padding:10px 18px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+    .lk-btn:hover{border-color:var(--acc)}
+    .lk-mail{white-space:pre-line;color:var(--dim);font-size:.95rem;border-top:1px solid var(--line);padding-top:16px}
+  </style>
+</head>
+<body>
+<header class="ob-top"><a class="ob-brand" href="/">jnuru<span>.studio</span></a><p class="ob-section">Just for you</p></header>
+<main class="lk">
+  <p class="ob-eyebrow">Onboarding link</p>
+  <h1 class="ob-q">Make a client's link.</h1>
+  <p class="ob-help">Fill this in after they pay. Deadlines count from the pay date: 7 days for logo and photos, 10 days for words and answers.</p>
+  <div class="ob-fields">
+    <div class="ob-field"><label class="ob-label" for="b">Business name</label><input class="ob-in" id="b" placeholder="Hill Barbers" /></div>
+    <div class="ob-field"><label class="ob-label" for="n">Their first name</label><input class="ob-in" id="n" placeholder="Marcus" /></div>
+    <div class="ob-field"><label class="ob-label" for="e">Their email <i>(for the welcome email)</i></label><input class="ob-in" id="e" type="email" placeholder="marcus@hillbarbers.com" /></div>
+    <div class="ob-field"><label class="ob-label" for="s">Scope</label>
+      <select class="ob-in" id="s"><option value="website">Website</option><option value="shopify">Shopify store</option><option value="brand">Brand identity</option><option value="brandsite">Brand + website</option></select></div>
+    <div class="ob-field"><label class="ob-label" for="d">Day they paid</label><input class="ob-in" id="d" type="date" /></div>
+  </div>
+  <div class="lk-out" aria-live="polite">
+    <code id="url"></code>
+    <div class="lk-row">
+      <button class="lk-btn" type="button" id="copy">Copy link</button>
+      <a class="lk-btn" id="open" target="_blank" rel="noopener">Open it</a>
+      <button class="lk-btn" type="button" id="copymail">Copy welcome email</button>
+      <a class="lk-btn" id="mail">Write the email</a>
+    </div>
+    <p class="lk-mail" id="mailtext"></p>
+  </div>
+</main>
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const d = $("d"); d.value = new Date().toLocaleDateString("en-CA");
+  const fmt = (iso, n) => { const x = new Date(iso + "T12:00:00"); x.setDate(x.getDate() + n); return x.toLocaleDateString("en-US", { weekday: "long", month: "short", day: "numeric" }); };
+  let link = "", body = "", subject = "";
+  const render = () => {
+    const p = new URLSearchParams();
+    if ($("b").value.trim()) p.set("b", $("b").value.trim());
+    if ($("n").value.trim()) p.set("n", $("n").value.trim());
+    p.set("s", $("s").value); p.set("d", d.value);
+    link = location.origin + "/onboarding/?" + p.toString();
+    $("url").textContent = link; $("open").href = link;
+    const name = $("n").value.trim() || "there", biz = $("b").value.trim() || "your business";
+    subject = "Welcome to Tambran, let's get " + biz + " started";
+    body = `Hey ${name},\n\nWelcome to the shade. I'm excited to build this with you.\n\nHere's your onboarding link. It takes about 15 minutes and saves as you go, so you can come back to it:\n${link}\n\nTwo dates to know:\nLogo and photos: ${fmt(d.value, 7)}\nWords and answers: ${fmt(d.value, 10)}\n\nThese dates are firm. If something isn't in by then, I keep building with stand-ins so your launch stays on track, and you can swap in your own later.\n\nOnce you're done, you'll see a button to book our kickoff call.\n\nTalk soon,\nJnuru`;
+    $("mailtext").textContent = body;
+    $("mail").href = "mailto:" + encodeURIComponent($("e").value.trim()) + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+  };
+  ["b", "n", "e", "s", "d"].forEach((id) => $(id).addEventListener("input", render));
+  const copy = (txt, btn, label) => navigator.clipboard.writeText(txt).then(() => { btn.textContent = "Copied"; setTimeout(() => (btn.textContent = label), 1400); });
+  $("copy").addEventListener("click", (e) => copy(link, e.target, "Copy link"));
+  $("copymail").addEventListener("click", (e) => copy("Subject: " + subject + "\n\n" + body, e.target, "Copy welcome email"));
+  render();
+})();
+</script>
+</body>
+</html>
