@@ -199,24 +199,96 @@
       <div>
         <p class="label label--light">( 05 ) Join</p>
         <h2 class="tb-join__title" id="join-title">Come sit in <em>the shade.</em></h2>
-        <p class="tb-join__sub">Tell me a little about your business and which plan you're thinking about. I'll text or email you back within 2 business days.</p>
+        <p class="tb-join__sub">A few quick steps, about a minute. Then I'll text or email you back within 2 business days.</p>
       </div>
-      <form class="tb-form" name="tambran-join" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+      <form class="onb" name="tambran-join" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
         <input type="hidden" name="form-name" value="tambran-join" />
-        <p class="sr-only"><label>Leave this empty <input name="bot-field" /></label></p>
-        <div class="tb-field"><label for="tj-name">Your name</label><input id="tj-name" name="name" autocomplete="name" required /></div>
-        <div class="tb-field"><label for="tj-biz">Business</label><input id="tj-biz" name="business" autocomplete="organization" required /></div>
-        <div class="tb-field"><label for="tj-contact">Phone or email</label><input id="tj-contact" name="contact" autocomplete="email" required /></div>
-        <div class="tb-field"><label for="tj-plan">Plan</label>
-          <select id="tj-plan" name="plan"><option>Not sure yet</option><option>Seed · $25/mo</option><option>Root · $65/mo</option><option>Shade · $100/mo</option><option>Grove · let's talk</option></select>
+        <p class="sr-only"><label>Leave this empty <input name="bot-field" tabindex="-1" /></label></p>
+        <input type="hidden" name="plan" value="" />
+        <input type="hidden" name="contactMethod" value="" />
+
+        <div class="onb__top">
+          <button type="button" class="onb__back" data-back hidden><span aria-hidden="true">←</span> Back</button>
+          <span class="onb__count" aria-live="polite"></span>
         </div>
-        <div class="tb-field tb-field--wide"><label for="tj-note">Anything else? <span>(optional)</span></label><textarea id="tj-note" name="note" rows="3"></textarea></div>
-        <p class="tb-form__err" role="alert"></p>
-        <button class="btn btn--light" type="submit">Join Tambran <span aria-hidden="true">→</span></button>
-        <div class="tb-form__done" tabindex="-1" role="status">
+        <div class="onb__bar" aria-hidden="true"><span></span></div>
+
+        <!-- 1 name -->
+        <section class="onb__step is-on" data-step data-need="name">
+          <p class="onb__eyebrow">Step 1</p>
+          <h3 class="onb__q"><label for="tj-name">First, what should I call you?</label></h3>
+          <input class="onb__input" id="tj-name" name="name" autocomplete="given-name" placeholder="Your first name" />
+          <p class="onb__err" role="alert"></p>
+          <button type="button" class="onb__go" data-next>Continue <span aria-hidden="true">→</span></button>
+          <p class="onb__hint">Press <kbd>Enter</kbd></p>
+        </section>
+
+        <!-- 2 business -->
+        <section class="onb__step" data-step data-need="business">
+          <p class="onb__eyebrow">Step 2</p>
+          <h3 class="onb__q"><span data-hi>Nice to meet you.</span> <label for="tj-biz">What's your business called?</label></h3>
+          <input class="onb__input" id="tj-biz" name="business" autocomplete="organization" placeholder="Business name" />
+          <label class="onb__small" for="tj-site">Got a website already? <span>(optional)</span></label>
+          <input class="onb__input onb__input--small" id="tj-site" name="site" inputmode="url" autocomplete="url" placeholder="yourbusiness.com" />
+          <p class="onb__err" role="alert"></p>
+          <button type="button" class="onb__go" data-next>Continue <span aria-hidden="true">→</span></button>
+        </section>
+
+        <!-- 3 plan -->
+        <section class="onb__step" data-step data-pick="plan">
+          <p class="onb__eyebrow">Step 3</p>
+          <h3 class="onb__q" id="q-plan">Which plan sounds right?</h3>
+          <p class="onb__help">You can change it later. No payment until we talk.</p>
+          <div class="onb__opts" role="radiogroup" aria-labelledby="q-plan">
+            <button type="button" class="onb__opt" role="radio" aria-checked="false" data-value="Seed · $25/mo"><span class="onb__key">1</span><span><b>Seed <i>$25/mo</i></b><small>1 small fix a month</small></span></button>
+            <button type="button" class="onb__opt" role="radio" aria-checked="false" data-value="Root · $65/mo"><span class="onb__key">2</span><span><b>Root <i>$65/mo</i></b><small>Up to 3 fixes, 1-day replies. Best fit for most</small></span></button>
+            <button type="button" class="onb__opt" role="radio" aria-checked="false" data-value="Shade · $100/mo"><span class="onb__key">3</span><span><b>Shade <i>$100/mo</i></b><small>Up to 6 fixes, first in line</small></span></button>
+            <button type="button" class="onb__opt" role="radio" aria-checked="false" data-value="Grove · let's talk"><span class="onb__key">4</span><span><b>Grove <i>let's talk</i></b><small>More than one site or location</small></span></button>
+            <button type="button" class="onb__opt" role="radio" aria-checked="false" data-value="Not sure yet"><span class="onb__key">5</span><span><b>Not sure yet</b><small>I'll help you pick</small></span></button>
+          </div>
+          <p class="onb__hint">Press <kbd>1</kbd> to <kbd>5</kbd></p>
+        </section>
+
+        <!-- 4 contact -->
+        <section class="onb__step" data-step data-need="contact">
+          <p class="onb__eyebrow">Step 4</p>
+          <h3 class="onb__q" id="q-how">How should I reach you?</h3>
+          <div class="onb__seg" role="radiogroup" aria-labelledby="q-how">
+            <button type="button" class="onb__segbtn" role="radio" aria-checked="true" data-method="Text">Text</button>
+            <button type="button" class="onb__segbtn" role="radio" aria-checked="false" data-method="Email">Email</button>
+          </div>
+          <label class="sr-only" for="tj-contact">Phone number or email</label>
+          <input class="onb__input" id="tj-contact" name="contact" type="tel" autocomplete="tel" inputmode="tel" placeholder="(314) 555-0123" />
+          <p class="onb__err" role="alert"></p>
+          <button type="button" class="onb__go" data-next>Continue <span aria-hidden="true">→</span></button>
+        </section>
+
+        <!-- 5 review -->
+        <section class="onb__step" data-step>
+          <p class="onb__eyebrow">Last step</p>
+          <h3 class="onb__q">Look good?</h3>
+          <dl class="onb__review">
+            <div><dt>Name</dt><dd data-show="name"></dd><button type="button" data-edit="0">Edit</button></div>
+            <div><dt>Business</dt><dd data-show="business"></dd><button type="button" data-edit="1">Edit</button></div>
+            <div><dt>Plan</dt><dd data-show="plan"></dd><button type="button" data-edit="2">Edit</button></div>
+            <div><dt>Reach me by</dt><dd data-show="contact"></dd><button type="button" data-edit="3">Edit</button></div>
+          </dl>
+          <label class="onb__small" for="tj-note">Anything I should know? <span>(optional)</span></label>
+          <textarea class="onb__input onb__input--small" id="tj-note" name="note" rows="2" placeholder="What's bugging you about your site right now?"></textarea>
+          <p class="onb__err" role="alert"></p>
+          <button type="submit" class="onb__go">Join Tambran <span aria-hidden="true">→</span></button>
+        </section>
+
+        <!-- done -->
+        <section class="onb__done" tabindex="-1" role="status">
           <svg viewBox="0 0 871 762" fill="currentColor" aria-hidden="true"><use href="#tambran-mark" /></svg>
-          <p><b>You're in the shade.</b> I'll reach out within 2 business days.</p>
-        </div>
+          <h3>You're in the shade<span data-show-first></span>.</h3>
+          <ol>
+            <li><span><b>I'll reach out</b> within 2 business days.</span></li>
+            <li><span><b>We take a quick look</b> at your site together.</span></li>
+            <li><span><b>No payment</b> until we've talked and you're sure.</span></li>
+          </ol>
+        </section>
       </form>
     </div>
   </section>
