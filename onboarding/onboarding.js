@@ -313,7 +313,7 @@
           });
         }
         fill.style.width = "100%"; li.classList.add("is-done"); ok.textContent = "Sent";
-        (state.files[drop.dataset.slot] = state.files[drop.dataset.slot] || []).push(file.name); save();
+        (state.files[drop.dataset.slot] = state.files[drop.dataset.slot] || []).push(file.name); save(); if (cur && cur.el && cur.el.contains(drop)) setNav();
       } catch {
         li.classList.add("is-bad"); ok.textContent = "Didn't send. Try again, or email it to hello@jnuru.studio.";
       } finally {
@@ -437,6 +437,8 @@
     goTo(vis().indexOf(cur) + 1);
   };
 
+  // the button reads "Skip for now" only while an optional screen is still empty
+  ["input", "change"].forEach((t) => root.addEventListener(t, () => { if (cur && cur.kind === "q" && !go.disabled) setNav(); }));
   go.addEventListener("click", next);
   back.addEventListener("click", () => goTo(vis().indexOf(cur) - 1, -1));
   document.addEventListener("keydown", (e) => {
