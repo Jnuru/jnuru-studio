@@ -1,0 +1,299 @@
+{
+  "business": "Divine Terre Skincare",
+  "first": "Korey",
+  "scope": "shopify",
+  "paid": "2026-12-16",
+  "due": {
+    "assets": "2027-01-02",
+    "words": "2027-01-05"
+  },
+  "note": "Bring your products to church this Sunday, Dec 20, so I can photograph them.",
+  "skip": [
+    "logo",
+    "photos",
+    "photoPlan",
+    "domain",
+    "words",
+    "productCount",
+    "productList",
+    "halfway"
+  ],
+  "extra": [
+    {
+      "after": "contact",
+      "id": "locked",
+      "sec": "The basics",
+      "title": "Here's what we've already locked in.",
+      "help": "<ul><li><b>Name:</b> Divine Terre leads the site, under the Divine Adornments umbrella.</li><li><b>Logo:</b> the one you sent. Nothing to upload.</li><li><b>Colors:</b> black, white and gold, with olive as the green.</li><li><b>Store:</b> your Shopify, same checkout. I'm set up as a collaborator.</li></ul>",
+      "fields": [
+        {
+          "name": "lockedOk",
+          "type": "check",
+          "label": "Looks right to me.",
+          "review": "Locked-in details OK"
+        },
+        {
+          "name": "lockedChange",
+          "type": "textarea",
+          "label": "Anything to change?",
+          "opt": true,
+          "review": "Changes to locked-in details"
+        }
+      ],
+      "need": [
+        "lockedOk"
+      ]
+    },
+    {
+      "after": "voiceCheer",
+      "id": "story",
+      "sec": "Your voice",
+      "title": "Tell me the sea moss story.",
+      "help": "Where it comes from, how it gets here, and why it matters to you. This becomes the heart of the site.",
+      "fields": [
+        {
+          "name": "story",
+          "type": "textarea",
+          "rows": 6,
+          "ph": "",
+          "review": "Sea moss story"
+        }
+      ],
+      "need": [
+        "story"
+      ]
+    },
+    {
+      "after": "story",
+      "id": "voiceWords",
+      "sec": "Your voice",
+      "title": "Pick the words that feel like Divine Terre.",
+      "help": "Pick up to four. Go with your gut.",
+      "fields": [
+        {
+          "name": "voiceWords",
+          "type": "multi",
+          "options": [
+            "Earthy",
+            "Luxe",
+            "Healing",
+            "Glam",
+            "Soft",
+            "Bold",
+            "Sacred",
+            "Warm",
+            "Pure",
+            "Grounded",
+            "Radiant",
+            "Playful"
+          ],
+          "review": "Voice words"
+        }
+      ],
+      "need": [
+        "voiceWords"
+      ]
+    },
+    {
+      "after": "voiceWords",
+      "id": "voice1",
+      "sec": "Your voice",
+      "title": "Which sounds more like you?",
+      "fields": [
+        {
+          "name": "voice1",
+          "type": "choice",
+          "options": [
+            [
+              "Pure sea moss, hand-carried from St. Lucia.",
+              ""
+            ],
+            [
+              "Your skin deserves something real.",
+              ""
+            ]
+          ],
+          "review": "Voice pick 1"
+        }
+      ],
+      "need": [
+        "voice1"
+      ]
+    },
+    {
+      "after": "voice1",
+      "id": "voice2",
+      "sec": "Your voice",
+      "title": "And this one?",
+      "fields": [
+        {
+          "name": "voice2",
+          "type": "choice",
+          "options": [
+            [
+              "Small batch. Big glow.",
+              ""
+            ],
+            [
+              "Made slowly, by hand, with care.",
+              ""
+            ]
+          ],
+          "review": "Voice pick 2"
+        }
+      ],
+      "need": [
+        "voice2"
+      ]
+    },
+    {
+      "after": "voice2",
+      "id": "voice3",
+      "sec": "Your voice",
+      "title": "Last one.",
+      "fields": [
+        {
+          "name": "voice3",
+          "type": "choice",
+          "options": [
+            [
+              "Heaven, from the earth.",
+              ""
+            ],
+            [
+              "Old remedies, made for today.",
+              ""
+            ]
+          ],
+          "review": "Voice pick 3"
+        }
+      ],
+      "need": [
+        "voice3"
+      ]
+    },
+    {
+      "after": "voice3",
+      "id": "pitch",
+      "sec": "Your voice",
+      "title": "Talk to me like a customer.",
+      "help": "How would you explain your best product at a pop-up? Type it out, or record a voice note on your phone and add it here.",
+      "fields": [
+        {
+          "name": "pitch",
+          "type": "textarea",
+          "rows": 5,
+          "opt": true,
+          "review": "Pop-up pitch"
+        },
+        {
+          "name": "pitchAudio",
+          "type": "files",
+          "slot": "Voice notes",
+          "label": "Or add a voice note",
+          "accept": "audio/*,video/*",
+          "multi": true
+        }
+      ],
+      "need": []
+    },
+    {
+      "after": "offer",
+      "id": "retire",
+      "sec": "Your store",
+      "title": "What should come off the site?",
+      "help": "Anything discontinued, like the cafe mocha scrub.",
+      "fields": [
+        {
+          "name": "retire",
+          "type": "textarea",
+          "ph": "Cafe mocha scrub",
+          "review": "Remove from site"
+        }
+      ],
+      "need": []
+    },
+    {
+      "after": "retire",
+      "id": "comingSoon",
+      "sec": "Your store",
+      "title": "What's coming soon?",
+      "help": "New products I should make room for, like the freeze-dried sea moss gels.",
+      "fields": [
+        {
+          "name": "comingSoon",
+          "type": "textarea",
+          "ph": "Freeze-dried sea moss gel: pineapple, blueberry",
+          "review": "Coming soon"
+        }
+      ],
+      "need": []
+    },
+    {
+      "after": "comingSoon",
+      "id": "digital",
+      "sec": "Your store",
+      "title": "Your digital products.",
+      "help": "Formula sheets, recipes and guides. Right now they live on Beacons.",
+      "fields": [
+        {
+          "name": "digitalMove",
+          "type": "choice",
+          "options": [
+            [
+              "Move them all to the new site",
+              ""
+            ],
+            [
+              "Move some",
+              ""
+            ],
+            [
+              "Keep them on Beacons for now",
+              ""
+            ]
+          ],
+          "review": "Digital products plan"
+        },
+        {
+          "name": "digitalList",
+          "type": "textarea",
+          "label": "What do you sell digitally now?",
+          "opt": true,
+          "ph": "Holiday DIY gift guide (3 recipes, $7)",
+          "review": "Digital products now"
+        }
+      ],
+      "need": [
+        "digitalMove"
+      ]
+    },
+    {
+      "after": "digital",
+      "id": "shoot",
+      "sec": "Your store",
+      "title": "Photo shoot: what am I shooting?",
+      "help": "List every product to bring to church this Sunday, Dec 20. I'll shoot them on black in my studio.",
+      "fields": [
+        {
+          "name": "shootList",
+          "type": "textarea",
+          "rows": 5,
+          "ph": "Triple Lavender & Sea Moss soap\nGrown Man soap\nLemongrass & Green Tea soap",
+          "review": "Products for the shoot"
+        }
+      ],
+      "need": [
+        "shootList"
+      ]
+    },
+    {
+      "after": "shoot",
+      "id": "halfway2",
+      "sec": "Your store",
+      "kind": "cheer",
+      "title": "Halfway there.",
+      "help": "Grab a tea if you need one. Everything's saved, so you can come back anytime."
+    }
+  ]
+}

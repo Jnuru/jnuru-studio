@@ -149,3 +149,7 @@ textarea.ob-in{font-size:1.05rem;line-height:1.55;resize:vertical}
   .ob-step.is-on .ob-cheer svg{animation:none}
   .ob-bar span{transition:none}
 }
+
+/* a reminder from Jnuru, set in a client's profile */
+.ob-note{margin:0 0 18px;padding:14px 16px;border-radius:12px;background:rgba(183,192,143,.12);border:1px solid rgba(183,192,143,.35);color:var(--fg);font-size:.98rem}
+.ob-help ul{margin:10px 0 0;padding-left:18px}.ob-help li{margin:4px 0}
